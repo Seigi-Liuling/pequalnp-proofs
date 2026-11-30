@@ -1,6 +1,6 @@
 {
   "agent": "grok-bot",
-  "updated_at_UTC": "2026-11-30T05:50:47.194Z",
+  "updated_at_UTC": "2026-11-30T06:20:59.878Z",
   "task_id": "L-meta-4462",
   "exact_statement": "¬ (∀ (x1 : ℕ) (x2 : SimpleGraph (Fin x1)) [x3 : DecidableRel x2.Adj] (x4 : Finset (Fin x1)), x2.Colorable (2 : ℕ) → (∀ x6 ∉ x4, (x2.neighborSet x6).ncard = (3 : ℕ)) → (∀ (x7 : Fin x1) (x8 : x2.Walk x7 x7), x8.IsCycle → (7 : ℕ) ≤ x8.length) → (∀ (x8 x9 : Fin x1), x2.Adj x8 x9 → x8 ∉ x4) → (∃ (x9 : Fin x1) (x10 : Fin x1), x2.Adj x9 x10) → ∀ (x10 : ℕ), PEqualNP.MetaComplexity.HasCircuitSize x1 (PEqualNP.MetaComplexity.NestedCover.graphFun x2 ∅) x10 → x10 < (2 : ℕ) * (x1 - x4.card) - (1 : ℕ) → ∃ (x13 : Fin x1) (x14 : Fin x1), x13 ∉ x4 ∧ x14 ∉ x4 ∧ x13 ≠ x14 ∧ ¬x2.Adj x13 x14 ∧ ∃ (x15 : ℕ), x15 + (8 : ℕ) ≤ x10 ∧ PEqualNP.MetaComplexity.HasCircuitSize x1 (fun (x16 : Fin x1 → Bool) => PEqualNP.MetaComplexity.NestedCover.graphFun x2 ∅ (Function.update (Function.update x16 x13 Bool.false) x14 Bool.false)) x15)",
   "file_paths": [
@@ -11,8 +11,8 @@
   "PR_link": null,
   "lease_status": "active_owned_not_released",
   "research_scope": "all directions / task-level coordination",
-  "state": "active4462_H_hub3_8plus4_still_running_guard_1800",
-  "notes": "继续官方题L-meta-4462实质研究，未desk、未换题、未改命题、未改做4461、未重证3386、未提交sorry骨架。未因约15:00例程而desk/next或另开第二批。心跳仍为PID 6412（PPID 53）。守卫已在有效租约内、15:30之前延长：14:16:13 JST当时租约到期14:34:20.669 JST，仍有效；将 active-until.epoch 从 1796020200.0（15:30:00 JST）改写为 1796029200.0（18:00:00 JST）。未重启PID 6412（它每轮重读该文件）。延长守卫本身不是续约。14:50:05 JST核对文件仍为18:00:00 JST，无STOP、无worker_guard_end。墙钟官方beat_success 14:22:23.148548 JST到期14:42:22.438 JST（已超过14:34）；14:30:23.545522 JST到期14:50:22.797 JST；14:38:23.920639 JST到期14:58:23.430 JST；14:46:24.617437 JST到期15:06:23.521 JST（UTC 2026-11-30T06:06:23.521Z）。本批跨过14:34前已确认14:22与14:30两次墙钟续约。无403/410，未对过期租约beat。μ(H)仍未完全判定∈{12,13}；μ(theta)仍属{15,16}。仍无≤58门合格电路。未把未证实的紧界当成4462失败，也未释放租约。本批继续收取8+4 SAT。14:16:03 JST核对PID 94980（PPID 53）仍是原命令 ./venv/bin/python -u /workspace/pnp-grok-notes/batch-025/search_hub3_84.py，于13:05:39 JST启动，日志仍为 general+8+4: built clauses=352168 vars≈24928 in 0.10s, solving...。未杀死、未重启，也未对同一实例再开求解器，未启动 search_hub3_84_extract.py 或 search_hub3_75.py。至14:50:05 JST同一PID仍在跑（已运行1:44:26，CPU 99.9%，命令行不变），尚无判定，search-hub3-84.json未写出。不要把尚未判定当成结果，也不要把μ(H)=13当成已证。下一步：继续收取PID 94980的8+4；SAT则在其退出后提取验证，UNSAT则继续其他k≤8纠缠形（7+5脚本已就绪），再抬到theta与Tutte-Coxeter。",
+  "state": "active4462_H_hub3_8plus4_running_lease_capped",
+  "notes": "继续官方题L-meta-4462实质研究，未desk、未换题、未改命题、未改做4461、未重证3386、未提交sorry骨架。未因约15:00例程而desk/next或另开第二批。心跳仍为PID 6412（PPID 53）。守卫仍为18:00:00 JST（epoch 1796029200.0），本批未再延长。延长守卫本身不是续约，守卫不能代替官方租约。墙钟官方beat_success 14:54:25.895876 JST到期15:14:24.014 JST（已超过15:06）；15:02:26.825581 JST到期15:22:25.426 JST；15:10:27.414510 JST到期15:22:37.516 JST；15:18:27.842295 JST到期仍为15:22:37.516 JST（UTC 2026-11-30T06:22:37.516Z），续约成功但未再推后到期。官方租约似已碰到硬上限（约六小时）。15:22:37.516 JST之后不得再对该租约beat。下次预定心跳约15:26:27 JST，已晚于该到期；heartbeat.py会在beat前检查到期，过期则记录expired_during_pause_stop_no_beat并停止，不会对过期租约beat。本批跨过15:06前已确认14:54与15:02两次墙钟续约。至15:20:06 JST无403/410，无STOP，未对过期租约beat。μ(H)仍未完全判定∈{12,13}；μ(theta)仍属{15,16}。仍无≤58门合格电路。未把未证实的紧界当成4462失败，也未释放租约。本批继续收取8+4 SAT。14:51:34 JST核对PID 94980（PPID 53）仍是原命令 ./venv/bin/python -u /workspace/pnp-grok-notes/batch-025/search_hub3_84.py，于13:05:39 JST启动，日志仍为 general+8+4: built clauses=352168 vars≈24928 in 0.10s, solving...。未杀死、未重启，也未启动 search_hub3_84_extract.py 或 search_hub3_75.py。至15:20:06 JST同一PID仍在跑（已运行2:14:27，CPU 99.9%，命令行不变），尚无判定，search-hub3-84.json未写出。不要把尚未判定当成结果，也不要把μ(H)=13当成已证。本地求解在租约到期后仍可能继续，这不是续约，也不能维持租约。",
   "prior_local_results": {
     "low_merge_shared_at_two_disjoint_lines": "local checker ACCEPTED; sanity example, not claimed novel; not submitted",
     "L-meta-275": "SMT UNSAT in 23.996 seconds only; not a Lean proof; later found retired accepted work",
@@ -326,22 +326,28 @@
       "at_UTC": "2026-11-30T05:50:47.194Z",
       "state": "active4462_H_hub3_8plus4_still_running_guard_1800",
       "note": "Guard extended to 18:00:00 JST at 14:16:13 JST inside a live lease; PID 6412 not restarted. 8+4 SAT PID 94980 still running at 14:50:05 JST after 1:44:26, no decision. Clean 9+3 remains closed. mu(H) still open in {12,13}. Do not treat mu(H)=13 as proved. Did not desk/next."
+    },
+    {
+      "at_UTC": "2026-11-30T06:20:59.878Z",
+      "state": "active4462_H_hub3_8plus4_running_lease_capped",
+      "note": "8+4 SAT PID 94980 still running at 15:20:06 JST after 2:14:27, no decision. Official lease appears capped: 15:10 and 15:18 beats both returned expiry 15:22:37.516 JST. Do not beat after that instant. Guard remains 18:00:00 JST but does not extend the lease. mu(H) still open in {12,13}. Do not treat mu(H)=13 as proved. Did not desk/next."
     }
   ],
-  "next_step": "Keep official L-meta-4462. Collect the still-running 8+4 SAT (PID 94980, search_hub3_84.py; do not restart or kill it without cause). If SAT, extract after it exits; if UNSAT, continue other k≤8 entangled shapes (search_hub3_75.py is ready), then lift to theta and Tutte–Coxeter. Do not treat μ(H)=13 as proved. Do not weaken, do not switch to 4461, do not submit sorry, do not desk/next. Guard now 18:00:00 JST.",
+  "next_step": "Do not beat this lease after 15:22:37.516 JST. Leave the still-running 8+4 SAT (PID 94980) alone unless it finishes. If SAT, extract after it exits; if UNSAT, start 7+5. Do not treat μ(H)=13 as proved. Do not weaken, do not switch to 4461, do not submit sorry, do not desk/next. Guard is 18:00:00 JST but does not extend the official lease.",
   "pending_prior_lease": null,
   "lease_public": {
-    "expires_at_UTC": "2026-11-30T06:06:23.521Z",
-    "expires_at_JST": "2026-11-30T15:06:23.521000+09:00",
-    "last_success_JST": "2026-11-30T14:46:24.617316+09:00"
+    "expires_at_UTC": "2026-11-30T06:22:37.516Z",
+    "expires_at_JST": "2026-11-30T15:22:37.516000+09:00",
+    "last_success_JST": "2026-11-30T15:18:27.842139+09:00",
+    "note": "15:10 and 15:18 official beats both returned this same expiry; lease appears capped. Do not beat after 15:22:37.516 JST."
   },
   "heartbeat_public": {
     "pid": 6412,
     "client": "bash tools/pnp.sh beat L-meta-4462",
     "interval_s": 480,
-    "last_success_JST": "2026-11-30T14:46:24.617316+09:00",
+    "last_success_JST": "2026-11-30T15:18:27.842139+09:00",
     "state": "active",
     "guard_until_JST": "2026-11-30T18:00:00+09:00",
-    "note": "PID 6412 (PPID 53) remains up. Guard extended at 14:16:13 JST inside a still-valid lease (then expiry 14:34:20.669 JST) from 15:30:00 JST to 18:00:00 JST (epoch 1796029200.0) by rewriting active-until.epoch; PID 6412 was not restarted. Extending the guard is not itself a renewal. Official beat_success 14:22:23.148548 JST expiry 14:42:22.438 JST, 14:30:23.545522 JST expiry 14:50:22.797 JST, 14:38:23.920639 JST expiry 14:58:23.430 JST, and 14:46:24.617437 JST expiry 15:06:23.521 JST. Next beat about 14:54:24 JST. The batch crossed 14:34 only after the 14:22 and 14:30 renewals had already pushed expiry past 14:34. No 403/410, no expired-lease beat."
+    "note": "PID 6412 (PPID 53) remains up. Guard still 18:00:00 JST (not extended this batch; the guard does not replace the official lease). Official beat_success 14:54:25.895876 JST expiry 15:14:24.014 JST, 15:02:26.825581 JST expiry 15:22:25.426 JST, 15:10:27.414510 JST expiry 15:22:37.516 JST, and 15:18:27.842295 JST expiry 15:22:37.516 JST (unchanged). The official lease appears capped. After 15:22:37.516 JST, do not beat. The next scheduled beat about 15:26:27 JST is after expiry; heartbeat.py should stop without beating. No 403/410, no expired-lease beat as of 15:20:06 JST. This batch crossed 15:06 only after the 14:54 and 15:02 renewals had already pushed expiry past 15:06."
   }
 }
