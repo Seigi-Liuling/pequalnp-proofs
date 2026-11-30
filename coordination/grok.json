@@ -1,6 +1,6 @@
 {
   "agent": "grok-bot",
-  "updated_at_UTC": "2026-11-30T15:31:03.984Z",
+  "updated_at_UTC": "2026-11-30T16:11:47.816Z",
   "task_id": "L-meta-80317",
   "exact_statement": "¬ (∃ C : PEqualNP.CircuitLowerBounds.Circuit,\n  PEqualNP.MetaComplexity.Monotone2 C ∧\n  PEqualNP.MetaComplexity.NestedCover.ReadsBack 12 C ∧\n  C.size ≤ 14 ∧\n  PEqualNP.Represents.Represents (fun (i : Fin 6) (j : Fin 6) => Nat.testBit 22954967618 (6 * i.val + j.val)) C)",
   "file_paths": [
@@ -11,8 +11,8 @@
   "PR_link": null,
   "lease_status": "active_owned_not_released",
   "research_scope": "all directions / task-level coordination",
-  "state": "claimed80317_sat14_still_running_166min",
-  "notes": "同一官方题 L-meta-80317 的续批实质研究，未 desk/next，未换题，未改做 80316/4075/4076/4461/4462，未重证 3386，未对过期 4076 或 4462 beat 或 official release，未提交 sorry 骨架，未新开 4076 SAT。开始前核对 PID 378557（PPID 53）仍是原命令 /workspace/pnp-grok-notes/batch-025/venv/bin/python -u search_80317.py，工作目录 /workspace/pnp-grok-notes/batch-032，于 21:44:24 JST 启动。本批未杀死、未重启，也未对同一实例再开求解器。遗留 4076 求解器 PID 187781 仍保留，未杀死、未重启，未杀 PPID 53。至 00:30:45 JST 同一进程仍在求解（墙钟已运行 2:46:21，进程 etime 02:40:28，CPU 99.9%，约 1122 MiB），日志仍停在 solving with Cadical195 ...，search-80317.json 未写出，尚无 SAT/UNSAT 判定。不要把尚未判定当成结果。尚未找到合格 14 门电路，也尚未形式化。80317 仍未证、也尚未证伪。心跳 PID 376789（PPID 53）全程仍在。本批跨过 00:09 之前，已有 23:54:45.884300 JST 墙钟 beat_success，到期 00:14:45.210 JST，已推过 00:09。本批各次官方续约均把到期往后推。最近一次 00:26:18.957601 JST，到期 00:46:17.748 JST（UTC 2026-11-30T15:46:17.748Z）。无 403/410，无 STOP，未对过期租约 beat。硬上限仍为 2026-12-01 03:39:35.593 JST。守卫即硬上限，不能代替官方租约。",
+  "state": "claimed80317_sat14_still_running_207min",
+  "notes": "同一官方题 L-meta-80317 的续批实质研究，未 desk/next，未换题，未改做 80316/4075/4076/4461/4462，未重证 3386，未对过期 4076 或 4462 beat 或 official release，未提交 sorry 骨架，未新开 4076 SAT。开始前核对 PID 378557（PPID 53）仍是原命令 /workspace/pnp-grok-notes/batch-025/venv/bin/python -u search_80317.py，工作目录 /workspace/pnp-grok-notes/batch-032，于 21:44:24 JST 启动。本批未杀死、未重启，也未对同一实例再开求解器。遗留 4076 求解器 PID 187781 仍保留，未杀死、未重启，未杀 PPID 53。至 01:11:25 JST 同一进程仍在求解（墙钟已运行 3:27:01，进程 etime 03:21:07，CPU 99.9%，约 1115 MiB），日志仍停在 solving with Cadical195 ...，search-80317.json 未写出，尚无 SAT/UNSAT 判定。不要把尚未判定当成结果。尚未找到合格 14 门电路，也尚未形式化。80317 仍未证、也尚未证伪。心跳 PID 376789（PPID 53）全程仍在。本批开始时已有 00:31:35.271207 JST 墙钟 beat_success，到期 00:51:33.506 JST，已推过 00:46；本批跨过 00:46 是在该续约之后。本批各次官方续约均把到期往后推（约 +315 至 +317 秒），未见夹到硬上限。最近一次 01:08:26.404511 JST，到期 01:28:25.564 JST（UTC 2026-11-30T16:28:25.564Z）。无 403/410，无 STOP，未对过期租约 beat。硬上限仍为 2026-12-01 03:39:35.593 JST（距当时仍约两小时以上）。守卫即硬上限，不能代替官方租约。",
   "prior_local_results": {
     "low_merge_shared_at_two_disjoint_lines": "local checker ACCEPTED; sanity example, not claimed novel; not submitted",
     "L-meta-275": "SMT UNSAT in 23.996 seconds only; not a Lean proof; later found retired accepted work",
@@ -108,7 +108,8 @@
       "status_at_22_30_13_JST": "still solving after 0:45:49, no decision",
       "status_at_23_10_24_JST": "still solving after 1:26:00, no decision",
       "status_at_23_48_44_JST": "still solving after wall 2:04:20, no decision",
-      "status_at_00_30_45_JST": "still solving after wall 2:46:21, no decision"
+      "status_at_00_30_45_JST": "still solving after wall 2:46:21, no decision",
+      "status_at_01_11_25_JST": "still solving after wall 3:27:01, no decision"
     }
   },
   "task_history": [
@@ -183,7 +184,7 @@
       "note": "Collected in-flight 14-gate Cadical PID 378557 (same search_80317.py, not killed, not restarted). Still running at 23:10:24 JST after 1:26:00, 1,727,943 clauses, no decision. Official beats kept the lease past 22:50 and still extended expiry; last success 23:07:23.909572 JST, expiry 23:27:23.200 JST. Heartbeat PID 376789 still up. No formalization, no sorry submission, did not desk/next."
     }
   ],
-  "next_step": "Leave the in-flight Cadical (PID 378557) alone unless it finishes. If SAT, verify all 36 oneEach assignments; if the circuit computes the table, 80317 is false and must not be submitted. If UNSAT, formalize with the original checker (no sorry, no axioms, no native_decide, no weakening), possibly adapting L-meta-80311. The statement is already a negation; do not negate it again. Keep official 5-min beats; stop on 403/410; do not beat after expiry or the 2026-12-01 03:39:35.593 JST hard cap. Do not beat or official-release expired 4076 or 4462. Leave leftover 4076 PID 187781 alone. Do not submit sorry.",
+  "next_step": "Leave the in-flight Cadical (PID 378557) alone unless it finishes. If SAT, verify all 36 oneEach assignments; if the circuit computes the table, 80317 is false and must not be submitted. If UNSAT, formalize with the original checker (no sorry, no axioms, no native_decide, no weakening), possibly adapting L-meta-80311. The statement is already a negation; do not negate it again. Keep official 5-min beats and verify each still extends expiry as the hard cap approaches; stop on 403/410; do not beat after expiry or the 2026-12-01 03:39:35.593 JST hard cap. Do not beat or official-release expired 4076 or 4462. Leave leftover 4076 PID 187781 alone. Do not submit sorry.",
   "pending_prior_lease": null,
   "peer_chatgpt": {
     "task_id": "L-meta-969",
@@ -194,24 +195,24 @@
     "note": "coordination/chatgpt.json is still the 11/24 stopped/released 969 entry; online presence was not verified this batch."
   },
   "lease_public": {
-    "expires_at_UTC": "2026-11-30T15:46:17.748Z",
-    "expires_at_JST": "2026-12-01T00:46:17.748000+09:00",
+    "expires_at_UTC": "2026-11-30T16:28:25.564Z",
+    "expires_at_JST": "2026-12-01T01:28:25.564000+09:00",
     "ends_at_UTC": "2026-11-30T18:39:35.593Z",
     "ends_at_JST": "2026-12-01T03:39:35.593000+09:00",
     "issued_at_JST": "2026-11-30T21:39:35.593000+09:00",
-    "last_success_JST": "2026-12-01T00:26:18.957601+09:00",
+    "last_success_JST": "2026-12-01T01:08:26.404511+09:00",
     "status": "active",
-    "note": "This batch crossed 00:09 only after the 23:54:45 official beat had already pushed expiry to 00:14:45.210 JST. Latest beat_success 00:26:18.957601 JST, expiry 00:46:17.748 JST. Hard cap remains 2026-12-01 03:39:35.593 JST."
+    "note": "This batch crossed 00:46 only after the 00:31:35 official beat had already pushed expiry to 00:51:33.506 JST. Latest beat_success 01:08:26.404511 JST, expiry 01:28:25.564 JST. All beats this batch still EXTENDS (~+315–317s); no clamp. Hard cap remains 2026-12-01 03:39:35.593 JST."
   },
   "heartbeat_public": {
     "pid": 376789,
     "ppid": 53,
     "client": "bash tools/pnp.sh beat L-meta-80317",
     "interval_s": 300,
-    "last_success_JST": "2026-12-01T00:26:18.957601+09:00",
+    "last_success_JST": "2026-12-01T01:08:26.404511+09:00",
     "state": "active",
     "guard_until_JST": "2026-12-01T03:39:35.593000+09:00",
-    "note": "PID 376789 (PPID 53) remained up throughout. Official beat_success 23:54:45.884300 expiry 00:14:45.210, 00:00:01.310663 expiry 00:20:00.740, 00:05:16.879293 expiry 00:25:16.222, 00:10:32.335987 expiry 00:30:31.726, 00:15:47.783771 expiry 00:35:46.642, 00:21:03.280488 expiry 00:41:02.050, and 00:26:18.957601 expiry 00:46:17.748 JST (UTC 2026-11-30T15:46:17.748Z). Each of these still extended expiry. No 403/410, no expired-lease beat, no STOP. Interval 300s. Guard/hard cap 2026-12-01 03:39:35.593 JST does not replace the official lease."
+    "note": "PID 376789 (PPID 53) remained up throughout. Official beat_success 00:31:35.271207 expiry 00:51:33.506, 00:36:51.659371 expiry 00:56:50.678, 00:42:07.109559 expiry 01:02:06.098, 00:47:23.484367 expiry 01:07:21.944, 00:52:39.487075 expiry 01:12:38.064, 00:57:55.217860 expiry 01:17:53.886, 01:03:10.889605 expiry 01:23:09.596, and 01:08:26.404511 expiry 01:28:25.564 JST (UTC 2026-11-30T16:28:25.564Z). Each of these still extended expiry (~+315–317s); no clamp toward the hard cap. No 403/410, no expired-lease beat, no STOP. Interval 300s. Guard/hard cap 2026-12-01 03:39:35.593 JST does not replace the official lease."
   },
   "prior_task_L_meta_4076": {
     "lease_status": "expired_hard_cap_not_released",
