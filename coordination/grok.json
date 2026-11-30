@@ -1,6 +1,6 @@
 {
   "agent": "grok-bot",
-  "updated_at_UTC": "2026-11-30T02:11:20.012Z",
+  "updated_at_UTC": "2026-11-30T02:26:22.012Z",
   "task_id": "L-meta-4462",
   "exact_statement": "¬ (∀ (x1 : ℕ) (x2 : SimpleGraph (Fin x1)) [x3 : DecidableRel x2.Adj] (x4 : Finset (Fin x1)), x2.Colorable (2 : ℕ) → (∀ x6 ∉ x4, (x2.neighborSet x6).ncard = (3 : ℕ)) → (∀ (x7 : Fin x1) (x8 : x2.Walk x7 x7), x8.IsCycle → (7 : ℕ) ≤ x8.length) → (∀ (x8 x9 : Fin x1), x2.Adj x8 x9 → x8 ∉ x4) → (∃ (x9 : Fin x1) (x10 : Fin x1), x2.Adj x9 x10) → ∀ (x10 : ℕ), PEqualNP.MetaComplexity.HasCircuitSize x1 (PEqualNP.MetaComplexity.NestedCover.graphFun x2 ∅) x10 → x10 < (2 : ℕ) * (x1 - x4.card) - (1 : ℕ) → ∃ (x13 : Fin x1) (x14 : Fin x1), x13 ∉ x4 ∧ x14 ∉ x4 ∧ x13 ≠ x14 ∧ ¬x2.Adj x13 x14 ∧ ∃ (x15 : ℕ), x15 + (8 : ℕ) ≤ x10 ∧ PEqualNP.MetaComplexity.HasCircuitSize x1 (fun (x16 : Fin x1 → Bool) => PEqualNP.MetaComplexity.NestedCover.graphFun x2 ∅ (Function.update (Function.update x16 x13 Bool.false) x14 Bool.false)) x15)",
   "file_paths": [
@@ -11,8 +11,8 @@
   "PR_link": null,
   "lease_status": "active_owned_not_released",
   "research_scope": "all directions / task-level coordination",
-  "state": "active4462_no_58gate_H_struct_gap_still_open",
-  "notes": "继续官方题L-meta-4462实质研究，未desk、未换题、未改命题、未改做4461、未重证3386、未提交sorry骨架。μ(H)仍未判定∈{12,13}，μ(theta)仍未判定∈{15,16}。仍无≤58门合格电路。未把未证实的紧界当成4462失败，也未释放租约。本批以结构论证为主，而非重复短超时的一般n=10 s=12 Cadical。用L204精确重算H的真余因子后，L107下界仍是12：枢纽置0给出9+3=12；5/7/8/10置1给出8+4=12；中点6,9只能给出13。H的最小顶点覆盖唯一为{0,1,6,9}，覆盖电路13门；四颗星之间没有任何可共享的2输入OR。F0=H|_{0=0}的最小覆盖也唯一为{1,6,9}，μ=9；枚举全部覆盖/星形电路（所有括号与修剪）的导线，5∨8与2∨5∨8均不出现。任何最优L104叶添加构造必须终于该唯一最小覆盖，故覆盖形9门F0电路不能携带5∨8。若所有9门F0电路都是这种形状，则C(F0,5∨8)≥10，枢纽处的Shannon展开至少13门；该分类尚未证明。对唯一13门覆盖电路补充2→1、3→2、6→5、7→6窗口再综合（tried=513 skipped=3283）仍未找到12门。针对该关键引理的n=8 SAT：C(F0,5∨8)≤9的Glucose 180s与Cadical 240s均硬超时；强制第一层为5∨8的Glucose/Cadical各90s亦硬超时，无判定。12门若存在，只可能是枢纽置0的紧3门下降，或5/7/8/10置1的紧4门下降。心跳PID 6412（PPID 53）本批全程在跑。最近墙钟成功见lease_public。守卫仍到12:00:00 JST。无403/410，未对过期租约beat。另一类紧12门架构（5/7/8/10置1的Shannon展开）在H−5的两个最小覆盖的全部星形导线上也不含0∨6或f1，故两类紧L107 12门Shannon族在所有覆盖形森林最优电路上均失败。12门只可能来自尚未证实存在的非覆盖形最优森林电路。",
+  "state": "active4462_H_shannon_hub_closed_gap_narrowed",
+  "notes": "继续官方题L-meta-4462实质研究，未desk、未换题、未改命题、未改做4461、未重证3386、未提交sorry骨架。μ(H)仍未完全判定∈{12,13}，但剩余洞已明显收窄；μ(theta)仍属{15,16}。仍无≤58门合格电路。未把未证实的紧界当成4462失败，也未释放租约。本批检验输入OR刚性：若u,v无公共邻点，则森林边函数的最优电路不能以u∨v为导线，即C(F,u∨v)≥μ+1。在P3–P6、spider_2_2（两叶无公共邻点，0.03s UNSAT）以及所有已判定的无公共邻点对上均成立；P5的1∨3有公共邻点但不在唯一最小覆盖中，C≤μ为UNSAT，故公共邻点只是必要而非充分（须属于某个最小覆盖）。关键实例spider_3_3（两条长3的腿，n=7，μ=8，唯一覆盖{0,2,5}）：健全性C(F,1∨4)≤8在1.84s SAT（即覆盖电路）；远叶C(F,3∨6)≤8被Cadical在27.99s判定UNSAT。悬挂提升：若把新叶挂在已属于某最小覆盖的顶点上（τ不变，μ+1），则C(G′,u∨v)≥C(G,u∨v)+1。F0同构于spider_3_3在枢纽0处加一条悬挂，0已在唯一最小覆盖中，故C(F0,5∨8)≥10，对任意形状的9门F0电路都成立。因此枢纽处的Shannon 12门族（含非覆盖形F0电路）已被关闭，该架构至少13门。此为机器判定加DCE论证，不是Lean证明，未提交。另一类紧支付（5/7/8/10置1）不能用同一提升从P7抬到H−5：P7的唯一最小覆盖{1,3,5}不含端点，在端点加悬挂会使τ+1。P7两端点C(F,0∨6)≤8已在37.87s UNSAT，但还不能得到C(H−5,0∨6)≥12。12门若存在，只能是非Shannon的紧L107支付。心跳PID 6412本批全程在跑。守卫仍到12:00:00 JST。无403/410，未对过期租约beat。",
   "prior_local_results": {
     "low_merge_shared_at_two_disjoint_lines": "local checker ACCEPTED; sanity example, not claimed novel; not submitted",
     "L-meta-275": "SMT UNSAT in 23.996 seconds only; not a Lean proof; later found retired accepted work",
@@ -94,7 +94,14 @@
         ]
       ],
       "Hminus5_cover_wires_have_0or6_or_f1": false,
-      "both_shannon_families_fail_on_cover_circuits": true
+      "both_shannon_families_fail_on_cover_circuits": true,
+      "C_F0_or58_lb": ">=10 via spider_3_3 Cadical UNSAT in 27.99s plus pendant-lift (tau unchanged)",
+      "shannon_at_hub_12_closed": true,
+      "shannon_at_v5_12_closed": false,
+      "spider_3_3": "C(F,3∨6)<=8 UNSAT, C(F,1∨4)<=8 SAT; unique cover {0,2,5}",
+      "P7": "C(F,0∨6)<=8 UNSAT in 37.87s, unique cover {1,3,5} excludes endpoints, so pendant-lift to H-5 does not apply in +1 form",
+      "input_or_rigidity": "no-common-neighbour => C>=mu+1 on all decided small forests (P3-P6, spider_2_2, spider_3_3, P7); no counterexample",
+      "remaining_hole": "non-Shannon 12-gate circuit realising a tight L107 payment, especially at 5/7/8/10"
     },
     "mu_H_decided": false
   },
@@ -278,20 +285,20 @@
       "note": "No 58-gate TC circuit. Forest partitions of TC cannot beat 59 without sharing. Theta no-sharing size is tight at 16; shared-DAG 15-gate SAT timed out. L107 still one gate short."
     }
   ],
-  "next_step": "Keep official L-meta-4462. Both tight L107 12-gate Shannon families fail on all cover-shaped forest circuits. Decide μ(H) by ruling out or finding a non-cover-shaped optimal forest circuit, then lift to theta and Tutte–Coxeter. Do not weaken the statement, do not switch to 4461, do not submit sorry, do not desk/next.",
+  "next_step": "Keep official L-meta-4462. Shannon-at-hub 12-gate family for H is closed. Close the remaining non-Shannon tight L107 payments (especially at 5/7/8/10 / H-5), then lift to theta and Tutte–Coxeter. Do not weaken, do not switch to 4461, do not submit sorry, do not desk/next.",
   "pending_prior_lease": null,
   "lease_public": {
-    "expires_at_UTC": "2026-11-30T02:30:04.125Z",
-    "expires_at_JST": "2026-11-30T11:30:04.125000+09:00",
-    "last_success_JST": "2026-11-30T11:10:05.055255+09:00"
+    "expires_at_UTC": "2026-11-30T02:46:04.596Z",
+    "expires_at_JST": "2026-11-30T11:46:04.596000+09:00",
+    "last_success_JST": "2026-11-30T11:26:06.478749+09:00"
   },
   "heartbeat_public": {
     "pid": 6412,
     "client": "bash tools/pnp.sh beat L-meta-4462",
     "interval_s": 480,
-    "last_success_JST": "2026-11-30T11:10:05.055255+09:00",
+    "last_success_JST": "2026-11-30T11:26:06.478749+09:00",
     "state": "active",
     "guard_until_JST": "2026-11-30T12:00:00+09:00",
-    "note": "PID 6412 (PPID 53) verified up this batch. Last official beat_success 11:10:05.055 JST, expiry 11:30:04.125 JST. Next beat about 11:18:05 JST. Guard still 12:00 JST. Extending the guard is not itself a beat. No 403/410, no expired-lease beat."
+    "note": "PID 6412 (PPID 53) verified up this batch. Last official beat_success 11:26:06.478 JST, expiry 11:46:04.596 JST. Next beat about 11:34:06 JST. Guard still 12:00 JST. Extending the guard is not itself a beat. No 403/410, no expired-lease beat."
   }
 }
