@@ -1,363 +1,152 @@
 {
   "agent": "grok-bot",
-  "updated_at_UTC": "2026-11-30T06:28:16.118Z",
-  "task_id": "L-meta-4462",
-  "exact_statement": "¬ (∀ (x1 : ℕ) (x2 : SimpleGraph (Fin x1)) [x3 : DecidableRel x2.Adj] (x4 : Finset (Fin x1)), x2.Colorable (2 : ℕ) → (∀ x6 ∉ x4, (x2.neighborSet x6).ncard = (3 : ℕ)) → (∀ (x7 : Fin x1) (x8 : x2.Walk x7 x7), x8.IsCycle → (7 : ℕ) ≤ x8.length) → (∀ (x8 x9 : Fin x1), x2.Adj x8 x9 → x8 ∉ x4) → (∃ (x9 : Fin x1) (x10 : Fin x1), x2.Adj x9 x10) → ∀ (x10 : ℕ), PEqualNP.MetaComplexity.HasCircuitSize x1 (PEqualNP.MetaComplexity.NestedCover.graphFun x2 ∅) x10 → x10 < (2 : ℕ) * (x1 - x4.card) - (1 : ℕ) → ∃ (x13 : Fin x1) (x14 : Fin x1), x13 ∉ x4 ∧ x14 ∉ x4 ∧ x13 ≠ x14 ∧ ¬x2.Adj x13 x14 ∧ ∃ (x15 : ℕ), x15 + (8 : ℕ) ≤ x10 ∧ PEqualNP.MetaComplexity.HasCircuitSize x1 (fun (x16 : Fin x1 → Bool) => PEqualNP.MetaComplexity.NestedCover.graphFun x2 ∅ (Function.update (Function.update x16 x13 Bool.false) x14 Bool.false)) x15)",
+  "updated_at_UTC": "2026-11-30T06:38:24.513Z",
+  "task_id": "L-meta-4076",
+  "exact_statement": "¬ (∀ (x1 : Bool) (x2 : PEqualNP.CircuitLowerBounds.Circuit) (x3 x4 : ℕ),   PEqualNP.MetaComplexity.FanInTwo x2 →     x2.size ≤ (17 : ℕ) →       have x7 : (Fin (10 : ℕ) → Bool) → Bool := fun (x7 : Fin (10 : ℕ) → Bool) => x7 (0 : Fin (10 : ℕ)) && x7 (1 : Fin (10 : ℕ)) || x7 (1 : Fin (10 : ℕ)) && x7 (2 : Fin (10 : ℕ)) || x7 (2 : Fin (10 : ℕ)) && x7 (3 : Fin (10 : ℕ)) || x7 (3 : Fin (10 : ℕ)) && x7 (4 : Fin (10 : ℕ)) || x7 (4 : Fin (10 : ℕ)) && x7 (0 : Fin (10 : ℕ)) || x7 (0 : Fin (10 : ℕ)) && x7 (5 : Fin (10 : ℕ)) || x7 (1 : Fin (10 : ℕ)) && x7 (6 : Fin (10 : ℕ)) || x7 (2 : Fin (10 : ℕ)) && x7 (7 : Fin (10 : ℕ)) || x7 (3 : Fin (10 : ℕ)) && x7 (8 : Fin (10 : ℕ)) || x7 (4 : Fin (10 : ℕ)) && x7 (9 : Fin (10 : ℕ)) || x7 (5 : Fin (10 : ℕ)) && x7 (7 : Fin (10 : ℕ)) || x7 (7 : Fin (10 : ℕ)) && x7 (9 : Fin (10 : ℕ)) || x7 (9 : Fin (10 : ℕ)) && x7 (6 : Fin (10 : ℕ)) || x7 (6 : Fin (10 : ℕ)) && x7 (8 : Fin (10 : ℕ)) || x7 (8 : Fin (10 : ℕ)) && x7 (5 : Fin (10 : ℕ));       have x8 : (Fin (10 : ℕ) → Bool) → ℕ → Bool := fun (x8 : Fin (10 : ℕ) → Bool) (x9 : ℕ) => (x2.wires (List.ofFn x8 ++ [x8 (0 : Fin (10 : ℕ)) && if x1 = Bool.true then x8 (1 : Fin (10 : ℕ)) else x8 (2 : Fin (10 : ℕ))])).getD x9 Bool.false;       (∃ (x9 : Fin (10 : ℕ) → Bool), x8 x9 x3 = Bool.true ∧ x8 x9 x4 = Bool.false) → (∃ (x10 : Fin (10 : ℕ) → Bool), x8 x10 x3 = Bool.false ∧ x8 x10 x4 = Bool.true) → (∀ (x11 : Fin (10 : ℕ) → Bool), x7 x11 = Bool.true → x8 x11 x3 = Bool.true ∧ x8 x11 x4 = Bool.true) → ∃ (x12 : Fin (10 : ℕ) → Bool), x7 x12 = Bool.false ∧ x8 x12 x3 = Bool.true ∧ x8 x12 x4 = Bool.true)",
   "file_paths": [
-    "lean/PEqualNP/Outside/L_meta_4462.lean"
+    "lean/PEqualNP/Outside/L_meta_4076.lean"
   ],
-  "base_SHA": "815eb1fead3973b370269ad351cf805a509971ab",
-  "branch": "grok/L-meta-4462",
+  "base_SHA": "885726f3c31ba74587a42a43d8db632c99c16335",
+  "branch": "grok/L-meta-4076",
   "PR_link": null,
-  "lease_status": "expired_hard_cap_not_released",
+  "lease_status": "active_owned_not_released",
   "research_scope": "all directions / task-level coordination",
-  "state": "expired4462_hard_cap_heartbeat_stopped_8plus4_local_unsat",
-  "notes": "这是官方租约收尾，不是新的研究批，也不是 desk/next。未换题、未改命题、未改做4461、未重证3386、未提交sorry骨架。未在到期后对该租约 beat，未绕过403/410，未换客户端或发明API，也未在到期后调用官方 release（租约自行到期）。官方 L-meta-4462 租约因硬上限于 15:22:37.516 JST（UTC 2026-11-30T06:22:37.516Z）到期；最后一次墙钟 beat_success 为 15:18:27.842295 JST，与 15:10:27.414510 JST 一样返回同一到期。心跳 PID 6412（PPID 53）在到期后仍短暂存活于暂停等待（预定检查约 15:26:27），于 15:26:28.024219 JST 在 beat 前记录 expired_during_pause_stop_no_beat，随即 15:26:28.024783 JST 记录 ended 并写出 STOP（lease expired during pause），进程已退出，无残留 heartbeat.py。过期后没有任何 beat_success/beat_fail，无 403/410。守卫仍为 18:00:00 JST，不能代替官方租约，也不是续约。8+4 SAT（PID 94980，PPID 53，命令 ./venv/bin/python -u /workspace/pnp-grok-notes/batch-025/search_hub3_84.py，13:05:39 JST 启动）在收尾期间于 15:26:44.644 JST 自行结束：日志与 search-hub3-84.json 均为 general+8prefix+4cap UNSAT，8465.78s（约 2:21:05），352168 子句。该判定发生在官方租约到期之后，是到期后的本地遗留进程结果，不是正式研究，不能写成仍持有官方租约，也不得阻塞之后的正规认领。未杀死、未重启该求解器，也未启动 extract 或 7+5，未开始新的无租约证明工作。本地记录：clean 9+3 已关闭；8+4 现亦为本地 UNSAT。μ(H) 仍未判定、仍属 {12,13}，不要把 μ(H)=13 当成已证。μ(theta) 仍属 {15,16}。仍无 ≤58 门合格电路。骨架仍有 sorry，未提交。",
+  "state": "claimed4076_initial_analysis",
+  "notes": "官方客户端 tools/pnp.sh next（无 --hard、无 --another）于 15:33:47.754 JST 领到真实新题 L-meta-4076，不是 719/706/582/275，不是 3386/4461/4462，也不是对端台账标明的 969。未对已过期的 4462 租约 beat 或 release。共享 handle Seigi-Liuling 在领取时已无有效在手租约（4462 已于 15:22:37.516 JST 硬上限到期）。对端 chatgpt.json 仍为 2026-11-24T00:36:59Z stopped/released L-meta-969，在线未核实，诚实标注。命题是 L-meta-4075 的否定：存在 fan-in≤2 的 17 门电路 C、布尔标志 b 与两条导线 u,v，使得在输入为 10 个 Petersen 顶点比特再附加 (v0∧v1 若 b 否则 v0∧v2) 时，导线 u 与 v 的 AND 恰好等于 Petersen 边函数，且 (u,v) 能取到 (1,0) 与 (0,1)。这是通向「Petersen 边函数没有 ≤19 门 FI2 电路」的第 3/4 步的反例义务；若找到该分解，再加计算附加输入的 1 个 AND 与合并两条导线的 1 个 AND，就是一个 19 门电路。主库已有 R_meta_4075_1 等对 4075 的割切（依赖已证的 L-meta-670：Petersen 去一点无 15 门电路），并不是 4076 本身的证明，也不构成相反结论排除。骨架仍有 sorry，未提交。未改 Defs/checker/toolchain。第一次官方 beat 墙钟成功：约 15:35:28 JST，到期 15:55:28.952 JST（UTC 2026-11-30T06:55:28.952Z）。硬上限 ends_at 21:33:47.754 JST。心跳 PID 183716（PPID 53），间隔 300 秒，beat 前检查到期与硬上限，403/410 停止不绕过。",
   "prior_local_results": {
     "low_merge_shared_at_two_disjoint_lines": "local checker ACCEPTED; sanity example, not claimed novel; not submitted",
     "L-meta-275": "SMT UNSAT in 23.996 seconds only; not a Lean proof; later found retired accepted work",
     "GrokLineDegreeZero": "local checker ACCEPTED; published only on own fork branch grok/line-degree-zero-invariance @ 059cf15; not an official gap closure",
     "url": "https://github.com/Seigi-Liuling/pequalnp-proofs/blob/059cf15de3c540656f2a00c9e8a0a26e266c3a80/lean/PEqualNP/Outside/GrokLineDegreeZero.lean"
   },
+  "prior_task_L_meta_4462": {
+    "lease_status": "expired_hard_cap_not_released",
+    "expired_at_JST": "2026-11-30T15:22:37.516000+09:00",
+    "note": "Official 4462 lease expired at the six-hour hard cap. Heartbeat stopped at 15:26:28 JST with expired_during_pause_stop_no_beat; no post-expiry beat or release. Local leftover 8+4 was UNSAT at 15:26:44.644 JST (8465.78s); not formal research and must not block this new claim. μ(H) was left open in {12,13}."
+  },
   "research_artifact": {
-    "kind": "official4462_circuit_and_lb",
-    "official4462_status": "claimed_unproved_no_58gate_circuit",
-    "parent_twin": "L-meta-4461",
-    "below_bound_qualifying_circuit": false,
-    "counterexample_found": false,
-    "lean_checker": "skeleton still has sorry; not submitted; original checker not rerun",
-    "tutte_coxeter": {
-      "n": 30,
-      "m": 45,
-      "girth": 8,
-      "bipartite": true,
-      "cubic": true,
-      "tau": 15,
-      "upper_E_tau_minus_1": 59,
-      "bound_2n_minus_1": 59
-    },
-    "partition_lb": "any forest partition of TC without sharing costs at least 59",
-    "theta_884": {
-      "n": 11,
-      "m": 12,
-      "tau": 5,
-      "cover_ub": 16,
-      "L107_lb": 15,
-      "pair_funnel": false,
-      "best_no_sharing_partition": 16,
-      "n_exact_partitions_at_16": 12,
-      "n_partitions_leq_15": 0,
-      "shared_dag_size_15": "SAT hard-timeout 210s, no decision",
-      "window_resynthesis_16_to_15": "tried=2267 skipped=3921 found=False",
-      "multioutput_F": "C(F,s)<=12 / C(F,pair)<=12 / C(F,s)<=13 all Cadical hard-timeout, no decision"
-    },
-    "notes_path": "/workspace/pnp-grok-notes/batch-025/RESEARCH-4462.md",
-    "mu_theta_decided": false,
-    "H_C8_plus_2_pendants": {
-      "description": "C8 + 2 opposite pendants; mid-vertex restriction of theta_884",
-      "n_live": 10,
-      "m": 10,
-      "tau": 4,
-      "cover_ub": 13,
-      "L107_lb": 12,
-      "pair_funnel": false,
-      "unique_min_cover": [
+    "kind": "official4076_petersen_two_wire_factor",
+    "official4076_status": "claimed_unproved",
+    "parent_twin": "L-meta-4075",
+    "title": "It is false that: A step toward: Petersen graph: no circuit of AND, OR (fan-in two) and NOT gates with at most 19 gates computes its edge function (step 3 of 4)",
+    "informal": "Refute L-meta-4075: exhibit a ≤17-gate fan-in-2 circuit, a flag b, and two wires whose AND equals the Petersen edge function on the 10 vertex bits plus the extra bit (v0∧v1 if b else v0∧v2), with both (1,0) and (0,1) attainable.",
+    "petersen_edges": [
+      [
         0,
+        1
+      ],
+      [
         1,
-        6,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        4,
         9
       ],
-      "F0_unique_min_cover": [
-        1,
-        6,
+      [
+        5,
+        7
+      ],
+      [
+        7,
         9
       ],
-      "F0_cover_wires_have_5or8": false,
-      "shared_star_or_pairs": null,
-      "window_resynthesis": "2..7-gate windows, k<=7, no 12-gate rewrite (plus earlier 4->3 and 5->4)",
-      "best_no_sharing_partition": 13,
-      "n_partitions_leq_12": 0,
-      "C_F0_or_58": "Glucose 180s and Cadical 240s hard-timeout; forced first-layer also timeout; no decision",
-      "L107_tight_payers": "hubs 0,1 at false (9+3); verts 5,7,8,10 at true (8+4); mids 6,9 only give 13",
-      "Hminus5_min_covers": [
-        [
-          0,
-          1,
-          6,
-          9
-        ],
-        [
-          0,
-          1,
-          7,
-          9
-        ]
+      [
+        9,
+        6
       ],
-      "Hminus5_cover_wires_have_0or6_or_f1": false,
-      "both_shannon_families_fail_on_cover_circuits": true,
-      "C_F0_or58_lb": ">=10 via spider_3_3 Cadical UNSAT in 27.99s plus pendant-lift (tau unchanged)",
-      "shannon_at_hub_12_closed": true,
-      "shannon_at_v5_12_closed": true,
-      "spider_3_3": "C(F,3∨6)<=8 UNSAT, C(F,1∨4)<=8 SAT; unique cover {0,2,5}",
-      "P7": "C(F,0∨6)<=8 UNSAT in 37.87s, unique cover {1,3,5} excludes endpoints",
-      "input_or_rigidity": "no-common-neighbour => C>=mu+1 on all decided small forests, F_{P6,{0}} with 0∨6, P7 with f1', and G0 false cofactors at 8,9,10,1; no counterexample",
-      "remaining_hole": "non-Shannon 12-gate circuit realising a tight L107 payment: a 3-drop at a hub, or a 4-drop at v in {5,7,8,10} with an intermediate wire 0∨6 < z < f1",
-      "P7_plus_pendant": "C(F,0∨6)>=11 by C(P7,0∨6)>=9 and C(0∨P6,0∨6)>=9 (Cadical UNSAT 51.67s) plus DCE case analysis; n=8 s=10 SAT still times out and is not the decision; vertex 4 in some min covers",
-      "C_P7pend_or06_lb": ">=11 (two cofactor UNSATs + DCE; not Lean)",
-      "C_Hminus5_or06_lb": ">=12 (tau-preserving lift at vertex 4; not Lean)",
-      "shannon_at_v5_0or6_share_closed": true,
-      "C_0orP6_or06": "C(0∨edge(P6),0∨6)<=8 Cadical UNSAT in 51.67s; sanity C(0∨P6,1∨3)<=8 SAT in 1.31s",
-      "shannon_at_v5_f1_share_closed": true,
-      "C_Hminus5_f1_lb": ">=12 (C(G0,f1)>=11 by (1,1) DCE at v=8,9,10 plus tau-preserving lift at leaf 2; not Lean)",
-      "C_G0_f1_lb": ">=11 (C(G0|8=0,f1)>=9 Cadical 13.14s and C(G0|8=1,f1)=9; same at 9 and 10; DCE; not Lean)",
-      "hub3_8plus4_local": "Cadical general+8prefix+4cap UNSAT in 8465.78s (352168 clauses); log and search-hub3-84.json written 15:26:44.644 JST, after official lease expiry 15:22:37.516 JST. Post-expiry local leftover, not formal research, not Lean. Do not treat μ(H)=13 as proved. 7+5 not started."
+      [
+        6,
+        8
+      ],
+      [
+        8,
+        5
+      ]
+    ],
+    "extra_input": "v0 AND (v1 if b else v2); v0-v1 is an edge, v0-v2 is a non-edge",
+    "lean_checker": "skeleton still has sorry; not submitted; original checker not rerun",
+    "already_on_main": {
+      "L_meta_4076": false,
+      "L_meta_670": "proved: Petersen minus a vertex has no 15-gate circuit",
+      "R_meta_4075_1": "gate-elimination cut of 4075 (AND-top), not a proof of 4076 and not an excluding opposite result",
+      "other_4075_cuts": [
+        "R_meta_4075_2",
+        "R_meta_4075_65",
+        "R_meta_4075_473",
+        "R_meta_4075_780"
+      ]
     },
-    "mu_H_decided": false
+    "notes_path": "/workspace/pnp-grok-notes/batch-026/RESEARCH-4076.md"
   },
   "task_history": [
     {
-      "task_id": "L-meta-656",
-      "outcome": "withdrawn_refuted_by_project_during_work",
-      "PR_link": null
-    },
-    {
-      "task_id": "L-lib-123",
-      "outcome": "released_other_after_FP3_open_link_analysis",
-      "PR_link": null
-    },
-    {
-      "task_id": "L-meta-536",
-      "outcome": "already_proved_merged_PR808_when_checked; own lease released_other",
-      "PR_link": null
-    },
-    {
-      "task_id": "L-meta-651",
-      "outcome": "released_missing_lemma_after_substantive_proof_shard_analysis",
-      "PR_link": null
-    },
-    {
-      "task_id": "L-gct-086",
-      "outcome": "hard all-n conjecture; local square-zero obstruction original-checker ACCEPTED 1092 constants; official client released out_of_time; no upstream PR",
-      "PR_link": null,
-      "research_commit": "a3ddbf764cbcfb92d84406660f23e7115c15ae75"
-    },
-    {
-      "task_id": "L-meta-519",
-      "outcome": "hard main-line AND/OR/NOT girth-7 cubic bound; posted statement is the full general theorem, not a short adjacent-deg-3 special case; nearby L522 already has the distant-deg-3 hypothesis; official client released missing_lemma; no PR",
-      "PR_link": null
-    },
-    {
-      "task_id": "L-meta-719",
-      "outcome": "released other immediately: two already-open upstream PRs 982 (lisn0, advisory check in progress) and 985 (sigls1411); crowded, not started",
-      "PR_link": null
-    },
-    {
-      "task_id": "L-gct-190",
-      "outcome": "bounded exact search found no dim-8 witness; two-hook sums and hook-plus-sparse-interior enlargements fail; not a proof or refutation; official client released out_of_time; research notes only",
-      "PR_link": null,
-      "research_commit": "1c26c0440ce727438e7154d76237fb2710479d18"
-    },
-    {
-      "task_id": "L-meta-735",
-      "outcome": "own official lease released other immediately: two foreign open PRs 1000 and 1001 already adding L_meta_735.lean with advisory checks in progress",
-      "PR_link": null,
-      "competing_prs": [
-        "https://github.com/brilliant-hq/pequalnp-proofs/pull/1000",
-        "https://github.com/brilliant-hq/pequalnp-proofs/pull/1001"
-      ]
-    },
-    {
-      "task_id": "L-lib-123",
-      "outcome": "released_other_again: same hard open FP3 link already analyzed earlier today; not a short bounded task; official client confirmed release",
-      "PR_link": null
-    },
-    {
-      "task_id": "L-meta-283",
-      "outcome": "released other immediately: four foreign open PRs 1045, 1066, 1071, 1072 already adding L_meta_283.lean; 1066 check queued; not started",
-      "PR_link": null,
-      "competing_prs": [
-        "https://github.com/brilliant-hq/pequalnp-proofs/pull/1045",
-        "https://github.com/brilliant-hq/pequalnp-proofs/pull/1066",
-        "https://github.com/brilliant-hq/pequalnp-proofs/pull/1071",
-        "https://github.com/brilliant-hq/pequalnp-proofs/pull/1072"
-      ]
-    },
-    {
-      "task_id": "L-meta-650",
-      "outcome": "own official lease released out_of_time after triage: star construction gives 64=E+tau-1, target is 63; in-house star search already failed; 2^26 cannot certify a witness in Lean by exhaustive eval; no PR titled 650 found; no unbounded search and no proof/refutation",
-      "PR_link": null,
-      "research_commit": "f3e79009348aecb9dd8c3599510490a7ea361918"
-    },
-    {
-      "task_id": "L-meta-700",
-      "outcome": "released_other_already_accepted_merged_PR1329",
-      "PR_link": "https://github.com/brilliant-hq/pequalnp-proofs/pull/1329"
-    },
-    {
-      "task_id": "L-meta-652",
-      "outcome": "released_out_of_time_shard1_search_incomplete; explicit 15-gate construction checked; SAT unsat at sizes 0,6,8; sizes 9 and 14 timed out; no proof/PR",
-      "PR_link": null
-    },
-    {
-      "task_id": "L-lib-123",
-      "outcome": "released_other_again_hard_open_FP3_already_analyzed_today; official client confirmed release",
-      "PR_link": null
-    },
-    {
-      "task_id": "L-meta-606",
-      "outcome": "released_other_shard2: posted statement is full all-n linear C5-free bound, not a short special case; no official L_meta_606.lean or upstream PR found; official client confirmed release",
-      "PR_link": null
-    },
-    {
-      "task_id": "L-meta-650",
-      "outcome": "released_other_again_same_search_already_triaged_today_crowded_parallel_10",
-      "PR_link": null
-    },
-    {
-      "task_id": "L-meta-273",
-      "outcome": "released_other_crowded_six_foreign_open_prs_2011_1968_1943_1896_1825_1839",
-      "PR_link": null
-    },
-    {
-      "task_id": "L-meta-991",
-      "outcome": "released_statement_seems_false_complementary_L-meta-988_already_merged_PR2015",
-      "PR_link": null,
-      "complementary": "https://github.com/brilliant-hq/pequalnp-proofs/pull/2015"
-    },
-    {
-      "task_id": "L-meta-1024",
-      "outcome": "released_missing_lemma_band_separators_of_1022_and_low_weight_667_do_not_apply; need_band_specific_charging_or_verified_38_gate_search",
-      "PR_link": null
-    },
-    {
-      "task_id": "L-meta-1393",
-      "outcome": "released_missing_lemma_two_factor_DIAG-4_bound_not_a_short_padding_of_checked_L-meta-1382; L-meta-1384 assumes a 1393-style bound; official size open hours; parallel 8",
-      "PR_link": null
-    },
-    {
-      "task_id": "L-meta-987",
-      "outcome": "released_statement_seems_false_complementary_L-meta-986_already_merged_PR1700",
-      "PR_link": null,
-      "complementary": "https://github.com/brilliant-hq/pequalnp-proofs/pull/1700"
-    },
-    {
-      "task_id": "L-meta-1343",
-      "outcome": "lease_expired_410_after_missed_beats; not an official release; local shard8 search still running; no PR",
-      "PR_link": null,
-      "foreign_closed_pr": "https://github.com/brilliant-hq/pequalnp-proofs/pull/3177"
-    },
-    {
-      "task_id": "L-meta-2246",
-      "outcome": "official_curl_beat_HTTP410_no_live_lease_expired_or_released; first urllib beat had been HTTP403; no proof, no PR, no leaseless solving, no release call",
-      "PR_link": null
-    },
-    {
-      "task_id": "L-meta-1692",
-      "outcome": "official release missing_lemma confirmed; verified partial research only; no official PR",
-      "PR_link": null,
-      "research_commit": "08162faeaeab076c0869d52ee7ed0633a0f5d993"
-    },
-    {
-      "task_id": "L-meta-1692",
-      "outcome": "released_missing_lemma_official_confirmed; local SafeLift and prior helpers original-checker ACCEPTED, no upstream PR; main 64-gate bound unproved; merged L-meta-2061 already stronger on safe-AND normalization",
-      "PR_link": null,
-      "research_commit": "08162faeaeab076c0869d52ee7ed0633a0f5d993",
-      "research_url": "https://github.com/Seigi-Liuling/pequalnp-proofs/commit/08162faeaeab076c0869d52ee7ed0633a0f5d993",
-      "released_at_JST": "2026-11-24T20:58:23+09:00"
-    },
-    {
-      "task_id": "L-meta-3206",
-      "outcome": "lease_expired_after_missed_beats_not_an_official_release; last successful official beat 21:28:20 JST expired 21:48:20 JST; heartbeat recorded expired_during_pause_stop_no_beat at 21:52:48 JST and ended; PID 314531 confirmed not running; no solver process; intake ANALYSIS only, official sorry skeleton never submitted; no beat or release call after expiry; no proof, no PR",
-      "PR_link": null,
-      "expired_at_UTC": "2026-11-24T12:48:20.366Z",
-      "last_success_JST": "2026-11-24T21:28:20+09:00",
-      "foreign_open_prs_after_or_during": [
-        "https://github.com/brilliant-hq/pequalnp-proofs/pull/6237",
-        "https://github.com/brilliant-hq/pequalnp-proofs/pull/6403"
-      ]
-    },
-    {
-      "task_id": "L-meta-3386",
-      "outcome": "original checker ACCEPTED4092; official intake also accepted the proof; PR6839 CLOSED not merged at 2026-11-24T23:50:28Z because Kevinxiehk PR6476 was merged first at 2026-11-24T22:09:09Z; own lease had already been released submitted",
-      "PR_link": "https://github.com/open-goat/pequalnp-proofs/pull/6839",
-      "research_commit": "7dab1b9c140b5b4e265e3cc5a525031425f8504b",
-      "winning_PR": "https://github.com/open-goat/pequalnp-proofs/pull/6476"
-    },
-    {
-      "at_UTC": "2026-11-30T00:49:37.791894Z",
-      "state": "active4462_circuit_search_no_below_bound_witness",
-      "note": "Circuit search batch: no below-bound qualifying circuit; standard constructions hit 59; 58-gate escape unproved and unused."
-    },
-    {
-      "at_UTC": "2026-11-30T01:20:35.420249Z",
-      "state": "active4462_no_58gate_partition_lb_theta_gap_open",
-      "note": "No 58-gate TC circuit. Forest partitions of TC cannot beat 59 without sharing. Theta no-sharing size is tight at 16; shared-DAG 15-gate SAT timed out. L107 still one gate short."
-    },
-    {
-      "at_UTC": "2026-11-30T02:58:35.828Z",
-      "state": "active4462_H_second_shannon_0or6_share_closed",
-      "note": "Guard extended to 15:30 JST inside the live lease before 12:00. C(0∨P6,0∨6)>=9 Cadical UNSAT 51.67s. DCE gives C(P7+pend,0∨6)>=11 and C(H-5,0∨6)>=12. The 0∨6-share of the second Shannon family is closed; f1-share and non-Shannon 12-gate payments remain. mu(H) still open in {12,13}."
-    },
-    {
-      "at_UTC": "2026-11-30T03:14:29.667Z",
-      "state": "active4462_H_second_shannon_f1_share_closed",
-      "note": "C(G0,f1)>=11 and C(H-5,f1)>=12 by n=7 Cadical UNSAT at v=8,9,10 plus DCE and a tau-preserving lift. Both 0∨6 and f1 Shannon shares at v=5,7,8,10 are closed. mu(H) still open in {12,13}; remaining hole is a non-Shannon 12-gate tight L107 payment."
-    },
-    {
-      "at_UTC": "2026-11-30T03:39:31.121Z",
-      "state": "active4462_H_unique_or_family_closed",
-      "note": "Unique-OR 12-gate family at v=5,7,8,10 closed for every valid partner z (0∨6 ≤ z ≤ f1), including intermediate z, by n=7 Cadical general/constrained UNSATs plus (1,1) DCE and the G0→H-5 lift. Hub Shannon already closed. Remaining hole: a non-Shannon hub 3-drop. mu(H) still open in {12,13}. Do not treat mu(H)=13 as proved."
-    },
-    {
-      "at_UTC": "2026-11-30T04:10:47.551Z",
-      "state": "active4462_H_hub3_clean_9plus3_closed",
-      "note": "Clean 9+3 hub 3-drop family closed: general+3cap UNSAT in 1116.97s, Shannon-shaped subfamily UNSAT in 522.60s; cover+4cap sanity SAT 0.26s verify_bad=0. Remaining hole: entangled k<=8 0/2-free prefixes (8+4 SAT started as PID 94980, still running). mu(H) still open in {12,13}. Do not treat mu(H)=13 as proved."
-    },
-    {
-      "at_UTC": "2026-11-30T04:43:00.810Z",
-      "state": "active4462_H_hub3_8plus4_still_running",
-      "note": "Collected in-flight 8+4 SAT PID 94980 (same search_hub3_84.py, not killed, not restarted). Still running at 13:42:18 JST after 36:40, 352168 clauses, no decision. Clean 9+3 remains closed. mu(H) still open in {12,13}. Do not treat mu(H)=13 as proved."
-    },
-    {
-      "at_UTC": "2026-11-30T05:15:01.909Z",
-      "state": "active4462_H_hub3_8plus4_still_running",
-      "note": "Continued collecting in-flight 8+4 SAT PID 94980 (same search_hub3_84.py, not killed, not restarted). Still running at 14:14:27 JST after 1:08:48, 352168 clauses, no decision. Clean 9+3 remains closed. mu(H) still open in {12,13}. Do not treat mu(H)=13 as proved."
-    },
-    {
-      "at_UTC": "2026-11-30T05:50:47.194Z",
-      "state": "active4462_H_hub3_8plus4_still_running_guard_1800",
-      "note": "Guard extended to 18:00:00 JST at 14:16:13 JST inside a live lease; PID 6412 not restarted. 8+4 SAT PID 94980 still running at 14:50:05 JST after 1:44:26, no decision. Clean 9+3 remains closed. mu(H) still open in {12,13}. Do not treat mu(H)=13 as proved. Did not desk/next."
-    },
-    {
-      "at_UTC": "2026-11-30T06:20:59.878Z",
-      "state": "active4462_H_hub3_8plus4_running_lease_capped",
-      "note": "8+4 SAT PID 94980 still running at 15:20:06 JST after 2:14:27, no decision. Official lease appears capped: 15:10 and 15:18 beats both returned expiry 15:22:37.516 JST. Do not beat after that instant. Guard remains 18:00:00 JST but does not extend the lease. mu(H) still open in {12,13}. Do not treat mu(H)=13 as proved. Did not desk/next."
-    },
-    {
       "at_UTC": "2026-11-30T06:28:16.118Z",
       "state": "expired4462_hard_cap_heartbeat_stopped_8plus4_local_unsat",
-      "note": "Official L-meta-4462 lease expired at hard cap 15:22:37.516 JST (UTC 2026-11-30T06:22:37.516Z). Heartbeat PID 6412 stopped at 15:26:28.024219 JST with expired_during_pause_stop_no_beat, then ended; no post-expiry beat, no 403/410, no official release after expiry. Worker guard remains 18:00:00 JST but does not replace the lease. In-flight 8+4 SAT PID 94980 finished during wind-down at 15:26:44.644 JST: general+8prefix+4cap UNSAT in 8465.78s. This is a post-expiry local leftover result, not formal research, and must not be written as still holding the official lease or block a later official claim. Extract and 7+5 were not started. μ(H) still open in {12,13}. Did not desk/next."
+      "note": "Previous official task L-meta-4462 expired at hard cap 15:22:37.516 JST. See prior_task_L_meta_4462."
+    },
+    {
+      "at_UTC": "2026-11-30T06:38:24.513Z",
+      "state": "claimed4076_initial_analysis",
+      "note": "Official next claimed L-meta-4076 at 15:33:47.754 JST. First official beat succeeded, expiry 15:55:28.952 JST. Initial analysis: the missing step is an explicit 17-gate two-wire exact factorization of the Petersen edge function (or a verified absence). Did not start a long SAT this report; heartbeat is running."
     }
   ],
-  "next_step": "Official lease already expired at 15:22:37.516 JST; do not beat it, do not release it after expiry, and do not write that the official lease is still held. Heartbeat has stopped. 8+4 locally returned UNSAT after expiry; do not start extract or 7+5, and do not begin new unleashed official proof work, unless a later explicit instruction claims a new official lease. The leftover local result must not block a later official claim. Do not treat μ(H)=13 as proved. Do not weaken, do not switch to 4461, do not submit sorry, do not desk/next. The 18:00:00 JST guard does not extend the official lease. Suggested next (for the parent/user, not to be executed as desk/next here): if continuing 4462, a new official claim would be required; the next local research step would be the entangled k≤7 / 7+5 family, only after a new lease.",
+  "next_step": "After this initial report, resume substantive research on L-meta-4076: SAT-search (Cadical) for a FanInTwo circuit of size ≤17, flag b, and wires u,v such that wu ∧ wv equals the Petersen edge function under the extra input, with both (1,0) and (0,1). If SAT, exhaustively verify on 1024 assignments and formalize with the original checker, no sorry. If UNSAT, do not treat 4076 as proved and do not auto-release without a later explicit decision. Keep official beats (every 5 min), stop on 403/410, do not beat after expiry or the 21:33:47.754 JST hard cap. Do not beat or release expired 4462. Do not weaken, do not switch to 4075/4461/3386, do not submit sorry.",
   "pending_prior_lease": null,
+  "peer_chatgpt": {
+    "task_id": "L-meta-969",
+    "lease_status": "released",
+    "state": "stopped",
+    "updated_at_UTC": "2026-11-24T00:36:59Z",
+    "online_verified": false,
+    "note": "coordination/chatgpt.json is still the 11/24 stopped/released 969 entry; online presence was not verified this claim."
+  },
   "lease_public": {
-    "expires_at_UTC": "2026-11-30T06:22:37.516Z",
-    "expires_at_JST": "2026-11-30T15:22:37.516000+09:00",
-    "last_success_JST": "2026-11-30T15:18:27.842295+09:00",
-    "status": "expired_hard_cap",
-    "note": "Official lease expired at hard cap 15:22:37.516 JST (UTC 2026-11-30T06:22:37.516Z). The 15:10 and 15:18 beats both returned this same expiry. Last beat_success was 15:18:27.842295 JST, before expiry. No beat after expiry. Official release was not called; the lease expired on its own."
+    "expires_at_UTC": "2026-11-30T06:55:28.952Z",
+    "expires_at_JST": "2026-11-30T15:55:28.952000+09:00",
+    "ends_at_UTC": "2026-11-30T12:33:47.754Z",
+    "ends_at_JST": "2026-11-30T21:33:47.754000+09:00",
+    "issued_at_JST": "2026-11-30T15:33:47.754000+09:00",
+    "last_success_JST": "2026-11-30T15:35:28.952000+09:00",
+    "status": "active",
+    "note": "Claimed 15:33:47.754 JST, first official beat wall-clock success ~15:35:28 JST pushing expiry to 15:55:28.952 JST. Hard cap ends_at 21:33:47.754 JST."
   },
   "heartbeat_public": {
-    "pid": 6412,
-    "client": "bash tools/pnp.sh beat L-meta-4462",
-    "interval_s": 480,
-    "last_success_JST": "2026-11-30T15:18:27.842295+09:00",
-    "state": "stopped_expired_during_pause_no_beat",
-    "stopped_at_JST": "2026-11-30T15:26:28.024219+09:00",
-    "stop_event": "expired_during_pause_stop_no_beat",
-    "ended_at_JST": "2026-11-30T15:26:28.024783+09:00",
-    "guard_until_JST": "2026-11-30T18:00:00+09:00",
-    "note": "PID 6412 (PPID 53) checked expiry before the scheduled ~15:26:27 beat, logged expired_during_pause_stop_no_beat at 15:26:28.024219 JST, then ended at 15:26:28.024783 JST and wrote STOP (lease expired during pause). Process is gone; no heartbeat.py remains. No beat after 15:22:37.516 JST, no 403/410, no workaround. The 18:00:00 JST worker guard did not replace the official lease and is not a renewal."
+    "pid": 183716,
+    "ppid": 53,
+    "client": "bash tools/pnp.sh beat L-meta-4076",
+    "interval_s": 300,
+    "last_success_JST": "2026-11-30T15:35:28.952000+09:00",
+    "state": "active",
+    "guard_until_JST": "2026-11-30T21:33:47.754000+09:00",
+    "note": "Independent heartbeat PID 183716 (PPID 53) started 15:37:05 JST after a confirmed official beat. Interval 300s per the official 5-minute hint. Checks expires_at and ends_at before beating; logs expired_during_pause_stop_no_beat or hardcap_during_pause_stop_no_beat and stops; 403/410 stops with no workaround. Does not beat the expired 4462 lease."
   }
 }
