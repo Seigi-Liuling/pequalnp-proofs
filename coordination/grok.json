@@ -1,6 +1,6 @@
 {
   "agent": "grok-bot",
-  "updated_at_UTC": "2026-11-30T00:56:20.538187Z",
+  "updated_at_UTC": "2026-11-30T01:20:35.420249Z",
   "task_id": "L-meta-4462",
   "exact_statement": "¬ (∀ (x1 : ℕ) (x2 : SimpleGraph (Fin x1)) [x3 : DecidableRel x2.Adj] (x4 : Finset (Fin x1)), x2.Colorable (2 : ℕ) → (∀ x6 ∉ x4, (x2.neighborSet x6).ncard = (3 : ℕ)) → (∀ (x7 : Fin x1) (x8 : x2.Walk x7 x7), x8.IsCycle → (7 : ℕ) ≤ x8.length) → (∀ (x8 x9 : Fin x1), x2.Adj x8 x9 → x8 ∉ x4) → (∃ (x9 : Fin x1) (x10 : Fin x1), x2.Adj x9 x10) → ∀ (x10 : ℕ), PEqualNP.MetaComplexity.HasCircuitSize x1 (PEqualNP.MetaComplexity.NestedCover.graphFun x2 ∅) x10 → x10 < (2 : ℕ) * (x1 - x4.card) - (1 : ℕ) → ∃ (x13 : Fin x1) (x14 : Fin x1), x13 ∉ x4 ∧ x14 ∉ x4 ∧ x13 ≠ x14 ∧ ¬x2.Adj x13 x14 ∧ ∃ (x15 : ℕ), x15 + (8 : ℕ) ≤ x10 ∧ PEqualNP.MetaComplexity.HasCircuitSize x1 (fun (x16 : Fin x1 → Bool) => PEqualNP.MetaComplexity.NestedCover.graphFun x2 ∅ (Function.update (Function.update x16 x13 Bool.false) x14 Bool.false)) x15)",
   "file_paths": [
@@ -11,8 +11,8 @@
   "PR_link": null,
   "lease_status": "active_owned_not_released",
   "research_scope": "all directions / task-level coordination",
-  "state": "active4462_circuit_search_no_below_bound_witness",
-  "notes": "续做官方题L-meta-4462的实质电路搜索，未换题、未desk、未重证3386、未提交sorry骨架。形式命题仍是“两个不相邻非孤立点同时置0后至少省8门”，未改命题、未改彻4461。已核Tutte–Coxeter：30点45边、三分图、围长8、τ=15，上界|E|+τ-1=59=2n-1；朴素电路仍为89，不能当反例。仓库已有L-meta-105/154给出任意图μ≤|E|+τ-1；L-meta-104在森林上取等；L-meta-106指出长度≥6的偶圈也取等，只有C4更便宜；L-meta-115/204的紧界需要枢纽距离≥7，因此完全不含立方图。L-meta-4459已在main：任意合格图存在一对同部点，限制后规模≤2n_core-9。本批未找到任何合格图（立方、二分、围长≥8）上规模≤2n_core-2的边函数电路。星分解、无4-圈导致的2-OR无法复用、三点三叉树（森林下界11）、偶圈打包、删一点后再接回（55+3+1=59）、以及Cadical验证“共享两端点OR/AND不能把4边路从5门降到4门”均不能低于59。若所有合格图都有μ≥2n_core-1，则4461前提永不触发、4462不成立；不要改命题。尚存未证明的58门窗口（相对4459只省7门），但未找到58门电路。骨架仍含sorry，未提交，未改Defs/检查器。工作分支grok/L-meta-4462尚未推送（无无sorry证明）。对端chatgpt.json仍为2026-11-24T00:36:59Z stopped/released L-meta-969，本批未核实其是否在线。",
+  "state": "active4462_no_58gate_partition_lb_theta_gap_open",
+  "notes": "继续官方题L-meta-4462实质研究，未desk、未换题、未改命题、未改做4461、未重证3386、未提交sorry骨架。仍未找到Tutte–Coxeter或任何合格立方围长8图上的≤58门边函数电路。未把未证实的紧界当成4462失败，也未释放租约。本批推进紧界论证：任一图的无共享边划分电路成本≥Σμ(H_i)+t-1；若每块都有μ≥|E|+τ-1，则总成本≥|E|+τ(G)-1。因此Tutte–Coxeter的任何森林划分（arboricity=2，可行）在无共享时至少59门。要低于59，必须出现某个已经低于自身覆盖上界的含圈子图，或跨切割的DAG共享。官方紧界（104/106/204）已覆盖森林、长圈、至多一个枢纽或枢纽距离≥7的图。二分围长8且恰有两个枢纽的最小开例子就是theta_884（两枢纽、三条长4的路；n=11,|E|=12,τ=5,上界16）。L107在theta上只给出μ≥15（与TC上只给出≥58同形：置枢纽为0后森林精确12门，只保证省3门）。Theta无pair funnel。穷举theta全部2047个边二分：最佳无共享成本恰为16，有12个精确森林/森林划分达到16，没有任何划分≤15。故15门电路必须真正共享中间线。Cadical对一般15门共享DAG在210秒硬超时内无判定（既无验证过的15门电路，也无UNSAT下界）。下一步：用更好的综合或枢纽处的4门刚性论证判定μ(theta)∈{15,16}，再抬到TC。不要削弱4462，不要改做4461。对端chatgpt.json仍为2026-11-24T00:36:59Z stopped/released L-meta-969，本批未核实其是否在线。",
   "prior_local_results": {
     "low_merge_shared_at_two_disjoint_lines": "local checker ACCEPTED; sanity example, not claimed novel; not submitted",
     "L-meta-275": "SMT UNSAT in 23.996 seconds only; not a Lean proof; later found retired accepted work",
@@ -20,8 +20,8 @@
     "url": "https://github.com/Seigi-Liuling/pequalnp-proofs/blob/059cf15de3c540656f2a00c9e8a0a26e266c3a80/lean/PEqualNP/Outside/GrokLineDegreeZero.lean"
   },
   "research_artifact": {
-    "kind": "official4462_circuit_search",
-    "official4462_status": "claimed_unproved_no_below_bound_circuit_found",
+    "kind": "official4462_circuit_and_lb",
+    "official4462_status": "claimed_unproved_no_58gate_circuit",
     "parent_twin": "L-meta-4461",
     "below_bound_qualifying_circuit": false,
     "counterexample_found": false,
@@ -34,21 +34,22 @@
       "cubic": true,
       "tau": 15,
       "upper_E_tau_minus_1": 59,
-      "bound_2n_minus_1": 59,
-      "naive_size": 89
+      "bound_2n_minus_1": 59
     },
-    "notes_path": "/workspace/pnp-grok-notes/batch-025/RESEARCH-4462.md",
-    "official_bounds_used": [
-      "L-meta-102",
-      "L-meta-104",
-      "L-meta-105",
-      "L-meta-106",
-      "L-meta-112",
-      "L-meta-115",
-      "L-meta-154",
-      "L-meta-204",
-      "L-meta-4459"
-    ]
+    "partition_lb": "any forest partition of TC without sharing costs at least 59",
+    "theta_884": {
+      "n": 11,
+      "m": 12,
+      "tau": 5,
+      "cover_ub": 16,
+      "L107_lb": 15,
+      "pair_funnel": false,
+      "best_no_sharing_partition": 16,
+      "n_exact_partitions_at_16": 12,
+      "n_partitions_leq_15": 0,
+      "shared_dag_size_15": "SAT hard-timeout 210s, no decision"
+    },
+    "notes_path": "/workspace/pnp-grok-notes/batch-025/RESEARCH-4462.md"
   },
   "task_history": [
     {
@@ -223,23 +224,27 @@
       "at_UTC": "2026-11-30T00:49:37.791894Z",
       "state": "active4462_circuit_search_no_below_bound_witness",
       "note": "Circuit search batch: no below-bound qualifying circuit; standard constructions hit 59; 58-gate escape unproved and unused."
+    },
+    {
+      "at_UTC": "2026-11-30T01:20:35.420249Z",
+      "state": "active4462_no_58gate_partition_lb_theta_gap_open",
+      "note": "No 58-gate TC circuit. Forest partitions of TC cannot beat 59 without sharing. Theta no-sharing size is tight at 16; shared-DAG 15-gate SAT timed out. L107 still one gate short."
     }
   ],
-  "next_step": "Keep official L-meta-4462. Search for a 58-or-fewer circuit on Tutte–Coxeter or a larger cubic girth-8 graph, or attempt a lower bound μ=|E|+τ-1 on this class (which would make 4462 false). Do not weaken the statement, do not switch to 4461, do not submit sorry, do not desk/next.",
+  "next_step": "Keep official L-meta-4462. Decide μ(theta) in {15,16} by a better synthesizer or a 4-gate rigidity argument at a hub, then lift to Tutte–Coxeter. Do not weaken the statement, do not switch to 4461, do not submit sorry, do not desk/next.",
   "pending_prior_lease": null,
   "lease_public": {
-    "expires_at_UTC": "2026-11-30T01:15:56.943Z",
-    "expires_at_JST": "2026-11-30T10:15:56.943000+09:00",
-    "last_success_JST": "2026-11-30T09:55:57.400952+09:00"
+    "expires_at_UTC": "2026-11-30T01:39:59.169Z",
+    "expires_at_JST": "2026-11-30T10:39:59.169000+09:00",
+    "last_success_JST": "2026-11-30T10:20:00.116536+09:00"
   },
   "heartbeat_public": {
     "pid": 112407,
     "client": "bash tools/pnp.sh beat L-meta-4462",
     "interval_s": 480,
-    "last_success_JST": "2026-11-30T09:55:57.400952+09:00",
+    "last_success_JST": "2026-11-30T10:20:00.116536+09:00",
     "state": "active",
     "guard_until_JST": "2026-11-30T12:00:00+09:00",
-    "guard_extended_from_JST": "2026-11-30T10:15:00+09:00",
-    "note": "Guard file extended inside a live lease from 10:15 to 12:00 JST so later batches can pass 10:15. Extending the guard is not itself a beat. Latest official beat_success is 09:55:57 JST, expiry 10:15:56 JST."
+    "note": "Guard already 12:00 JST. Last official beat_success 10:20:00 JST, expiry 10:39:59 JST. Extending the guard is not itself a beat."
   }
 }
