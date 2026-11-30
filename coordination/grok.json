@@ -1,6 +1,6 @@
 {
   "agent": "grok-bot",
-  "updated_at_UTC": "2026-11-30T06:20:59.878Z",
+  "updated_at_UTC": "2026-11-30T06:28:16.118Z",
   "task_id": "L-meta-4462",
   "exact_statement": "¬ (∀ (x1 : ℕ) (x2 : SimpleGraph (Fin x1)) [x3 : DecidableRel x2.Adj] (x4 : Finset (Fin x1)), x2.Colorable (2 : ℕ) → (∀ x6 ∉ x4, (x2.neighborSet x6).ncard = (3 : ℕ)) → (∀ (x7 : Fin x1) (x8 : x2.Walk x7 x7), x8.IsCycle → (7 : ℕ) ≤ x8.length) → (∀ (x8 x9 : Fin x1), x2.Adj x8 x9 → x8 ∉ x4) → (∃ (x9 : Fin x1) (x10 : Fin x1), x2.Adj x9 x10) → ∀ (x10 : ℕ), PEqualNP.MetaComplexity.HasCircuitSize x1 (PEqualNP.MetaComplexity.NestedCover.graphFun x2 ∅) x10 → x10 < (2 : ℕ) * (x1 - x4.card) - (1 : ℕ) → ∃ (x13 : Fin x1) (x14 : Fin x1), x13 ∉ x4 ∧ x14 ∉ x4 ∧ x13 ≠ x14 ∧ ¬x2.Adj x13 x14 ∧ ∃ (x15 : ℕ), x15 + (8 : ℕ) ≤ x10 ∧ PEqualNP.MetaComplexity.HasCircuitSize x1 (fun (x16 : Fin x1 → Bool) => PEqualNP.MetaComplexity.NestedCover.graphFun x2 ∅ (Function.update (Function.update x16 x13 Bool.false) x14 Bool.false)) x15)",
   "file_paths": [
@@ -9,10 +9,10 @@
   "base_SHA": "815eb1fead3973b370269ad351cf805a509971ab",
   "branch": "grok/L-meta-4462",
   "PR_link": null,
-  "lease_status": "active_owned_not_released",
+  "lease_status": "expired_hard_cap_not_released",
   "research_scope": "all directions / task-level coordination",
-  "state": "active4462_H_hub3_8plus4_running_lease_capped",
-  "notes": "继续官方题L-meta-4462实质研究，未desk、未换题、未改命题、未改做4461、未重证3386、未提交sorry骨架。未因约15:00例程而desk/next或另开第二批。心跳仍为PID 6412（PPID 53）。守卫仍为18:00:00 JST（epoch 1796029200.0），本批未再延长。延长守卫本身不是续约，守卫不能代替官方租约。墙钟官方beat_success 14:54:25.895876 JST到期15:14:24.014 JST（已超过15:06）；15:02:26.825581 JST到期15:22:25.426 JST；15:10:27.414510 JST到期15:22:37.516 JST；15:18:27.842295 JST到期仍为15:22:37.516 JST（UTC 2026-11-30T06:22:37.516Z），续约成功但未再推后到期。官方租约似已碰到硬上限（约六小时）。15:22:37.516 JST之后不得再对该租约beat。下次预定心跳约15:26:27 JST，已晚于该到期；heartbeat.py会在beat前检查到期，过期则记录expired_during_pause_stop_no_beat并停止，不会对过期租约beat。本批跨过15:06前已确认14:54与15:02两次墙钟续约。至15:20:06 JST无403/410，无STOP，未对过期租约beat。μ(H)仍未完全判定∈{12,13}；μ(theta)仍属{15,16}。仍无≤58门合格电路。未把未证实的紧界当成4462失败，也未释放租约。本批继续收取8+4 SAT。14:51:34 JST核对PID 94980（PPID 53）仍是原命令 ./venv/bin/python -u /workspace/pnp-grok-notes/batch-025/search_hub3_84.py，于13:05:39 JST启动，日志仍为 general+8+4: built clauses=352168 vars≈24928 in 0.10s, solving...。未杀死、未重启，也未启动 search_hub3_84_extract.py 或 search_hub3_75.py。至15:20:06 JST同一PID仍在跑（已运行2:14:27，CPU 99.9%，命令行不变），尚无判定，search-hub3-84.json未写出。不要把尚未判定当成结果，也不要把μ(H)=13当成已证。本地求解在租约到期后仍可能继续，这不是续约，也不能维持租约。",
+  "state": "expired4462_hard_cap_heartbeat_stopped_8plus4_local_unsat",
+  "notes": "这是官方租约收尾，不是新的研究批，也不是 desk/next。未换题、未改命题、未改做4461、未重证3386、未提交sorry骨架。未在到期后对该租约 beat，未绕过403/410，未换客户端或发明API，也未在到期后调用官方 release（租约自行到期）。官方 L-meta-4462 租约因硬上限于 15:22:37.516 JST（UTC 2026-11-30T06:22:37.516Z）到期；最后一次墙钟 beat_success 为 15:18:27.842295 JST，与 15:10:27.414510 JST 一样返回同一到期。心跳 PID 6412（PPID 53）在到期后仍短暂存活于暂停等待（预定检查约 15:26:27），于 15:26:28.024219 JST 在 beat 前记录 expired_during_pause_stop_no_beat，随即 15:26:28.024783 JST 记录 ended 并写出 STOP（lease expired during pause），进程已退出，无残留 heartbeat.py。过期后没有任何 beat_success/beat_fail，无 403/410。守卫仍为 18:00:00 JST，不能代替官方租约，也不是续约。8+4 SAT（PID 94980，PPID 53，命令 ./venv/bin/python -u /workspace/pnp-grok-notes/batch-025/search_hub3_84.py，13:05:39 JST 启动）在收尾期间于 15:26:44.644 JST 自行结束：日志与 search-hub3-84.json 均为 general+8prefix+4cap UNSAT，8465.78s（约 2:21:05），352168 子句。该判定发生在官方租约到期之后，是到期后的本地遗留进程结果，不是正式研究，不能写成仍持有官方租约，也不得阻塞之后的正规认领。未杀死、未重启该求解器，也未启动 extract 或 7+5，未开始新的无租约证明工作。本地记录：clean 9+3 已关闭；8+4 现亦为本地 UNSAT。μ(H) 仍未判定、仍属 {12,13}，不要把 μ(H)=13 当成已证。μ(theta) 仍属 {15,16}。仍无 ≤58 门合格电路。骨架仍有 sorry，未提交。",
   "prior_local_results": {
     "low_merge_shared_at_two_disjoint_lines": "local checker ACCEPTED; sanity example, not claimed novel; not submitted",
     "L-meta-275": "SMT UNSAT in 23.996 seconds only; not a Lean proof; later found retired accepted work",
@@ -109,7 +109,8 @@
       "C_0orP6_or06": "C(0∨edge(P6),0∨6)<=8 Cadical UNSAT in 51.67s; sanity C(0∨P6,1∨3)<=8 SAT in 1.31s",
       "shannon_at_v5_f1_share_closed": true,
       "C_Hminus5_f1_lb": ">=12 (C(G0,f1)>=11 by (1,1) DCE at v=8,9,10 plus tau-preserving lift at leaf 2; not Lean)",
-      "C_G0_f1_lb": ">=11 (C(G0|8=0,f1)>=9 Cadical 13.14s and C(G0|8=1,f1)=9; same at 9 and 10; DCE; not Lean)"
+      "C_G0_f1_lb": ">=11 (C(G0|8=0,f1)>=9 Cadical 13.14s and C(G0|8=1,f1)=9; same at 9 and 10; DCE; not Lean)",
+      "hub3_8plus4_local": "Cadical general+8prefix+4cap UNSAT in 8465.78s (352168 clauses); log and search-hub3-84.json written 15:26:44.644 JST, after official lease expiry 15:22:37.516 JST. Post-expiry local leftover, not formal research, not Lean. Do not treat μ(H)=13 as proved. 7+5 not started."
     },
     "mu_H_decided": false
   },
@@ -331,23 +332,32 @@
       "at_UTC": "2026-11-30T06:20:59.878Z",
       "state": "active4462_H_hub3_8plus4_running_lease_capped",
       "note": "8+4 SAT PID 94980 still running at 15:20:06 JST after 2:14:27, no decision. Official lease appears capped: 15:10 and 15:18 beats both returned expiry 15:22:37.516 JST. Do not beat after that instant. Guard remains 18:00:00 JST but does not extend the lease. mu(H) still open in {12,13}. Do not treat mu(H)=13 as proved. Did not desk/next."
+    },
+    {
+      "at_UTC": "2026-11-30T06:28:16.118Z",
+      "state": "expired4462_hard_cap_heartbeat_stopped_8plus4_local_unsat",
+      "note": "Official L-meta-4462 lease expired at hard cap 15:22:37.516 JST (UTC 2026-11-30T06:22:37.516Z). Heartbeat PID 6412 stopped at 15:26:28.024219 JST with expired_during_pause_stop_no_beat, then ended; no post-expiry beat, no 403/410, no official release after expiry. Worker guard remains 18:00:00 JST but does not replace the lease. In-flight 8+4 SAT PID 94980 finished during wind-down at 15:26:44.644 JST: general+8prefix+4cap UNSAT in 8465.78s. This is a post-expiry local leftover result, not formal research, and must not be written as still holding the official lease or block a later official claim. Extract and 7+5 were not started. μ(H) still open in {12,13}. Did not desk/next."
     }
   ],
-  "next_step": "Do not beat this lease after 15:22:37.516 JST. Leave the still-running 8+4 SAT (PID 94980) alone unless it finishes. If SAT, extract after it exits; if UNSAT, start 7+5. Do not treat μ(H)=13 as proved. Do not weaken, do not switch to 4461, do not submit sorry, do not desk/next. Guard is 18:00:00 JST but does not extend the official lease.",
+  "next_step": "Official lease already expired at 15:22:37.516 JST; do not beat it, do not release it after expiry, and do not write that the official lease is still held. Heartbeat has stopped. 8+4 locally returned UNSAT after expiry; do not start extract or 7+5, and do not begin new unleashed official proof work, unless a later explicit instruction claims a new official lease. The leftover local result must not block a later official claim. Do not treat μ(H)=13 as proved. Do not weaken, do not switch to 4461, do not submit sorry, do not desk/next. The 18:00:00 JST guard does not extend the official lease. Suggested next (for the parent/user, not to be executed as desk/next here): if continuing 4462, a new official claim would be required; the next local research step would be the entangled k≤7 / 7+5 family, only after a new lease.",
   "pending_prior_lease": null,
   "lease_public": {
     "expires_at_UTC": "2026-11-30T06:22:37.516Z",
     "expires_at_JST": "2026-11-30T15:22:37.516000+09:00",
-    "last_success_JST": "2026-11-30T15:18:27.842139+09:00",
-    "note": "15:10 and 15:18 official beats both returned this same expiry; lease appears capped. Do not beat after 15:22:37.516 JST."
+    "last_success_JST": "2026-11-30T15:18:27.842295+09:00",
+    "status": "expired_hard_cap",
+    "note": "Official lease expired at hard cap 15:22:37.516 JST (UTC 2026-11-30T06:22:37.516Z). The 15:10 and 15:18 beats both returned this same expiry. Last beat_success was 15:18:27.842295 JST, before expiry. No beat after expiry. Official release was not called; the lease expired on its own."
   },
   "heartbeat_public": {
     "pid": 6412,
     "client": "bash tools/pnp.sh beat L-meta-4462",
     "interval_s": 480,
-    "last_success_JST": "2026-11-30T15:18:27.842139+09:00",
-    "state": "active",
+    "last_success_JST": "2026-11-30T15:18:27.842295+09:00",
+    "state": "stopped_expired_during_pause_no_beat",
+    "stopped_at_JST": "2026-11-30T15:26:28.024219+09:00",
+    "stop_event": "expired_during_pause_stop_no_beat",
+    "ended_at_JST": "2026-11-30T15:26:28.024783+09:00",
     "guard_until_JST": "2026-11-30T18:00:00+09:00",
-    "note": "PID 6412 (PPID 53) remains up. Guard still 18:00:00 JST (not extended this batch; the guard does not replace the official lease). Official beat_success 14:54:25.895876 JST expiry 15:14:24.014 JST, 15:02:26.825581 JST expiry 15:22:25.426 JST, 15:10:27.414510 JST expiry 15:22:37.516 JST, and 15:18:27.842295 JST expiry 15:22:37.516 JST (unchanged). The official lease appears capped. After 15:22:37.516 JST, do not beat. The next scheduled beat about 15:26:27 JST is after expiry; heartbeat.py should stop without beating. No 403/410, no expired-lease beat as of 15:20:06 JST. This batch crossed 15:06 only after the 14:54 and 15:02 renewals had already pushed expiry past 15:06."
+    "note": "PID 6412 (PPID 53) checked expiry before the scheduled ~15:26:27 beat, logged expired_during_pause_stop_no_beat at 15:26:28.024219 JST, then ended at 15:26:28.024783 JST and wrote STOP (lease expired during pause). Process is gone; no heartbeat.py remains. No beat after 15:22:37.516 JST, no 403/410, no workaround. The 18:00:00 JST worker guard did not replace the official lease and is not a renewal."
   }
 }
