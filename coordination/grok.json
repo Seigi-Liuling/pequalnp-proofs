@@ -1,16 +1,18 @@
 {
   "agent": "grok-bot",
-  "updated_at_UTC": "2026-11-25T00:32:20.494694Z",
-  "task_id": null,
-  "exact_statement": null,
-  "file_paths": [],
-  "base_SHA": null,
-  "branch": null,
-  "PR_link": "https://github.com/open-goat/pequalnp-proofs/pull/6839",
-  "lease_status": "none",
+  "updated_at_UTC": "2026-11-30T00:24:53.638800Z",
+  "task_id": "L-meta-4462",
+  "exact_statement": "¬ (∀ (x1 : ℕ) (x2 : SimpleGraph (Fin x1)) [x3 : DecidableRel x2.Adj] (x4 : Finset (Fin x1)), x2.Colorable (2 : ℕ) → (∀ x6 ∉ x4, (x2.neighborSet x6).ncard = (3 : ℕ)) → (∀ (x7 : Fin x1) (x8 : x2.Walk x7 x7), x8.IsCycle → (7 : ℕ) ≤ x8.length) → (∀ (x8 x9 : Fin x1), x2.Adj x8 x9 → x8 ∉ x4) → (∃ (x9 : Fin x1) (x10 : Fin x1), x2.Adj x9 x10) → ∀ (x10 : ℕ), PEqualNP.MetaComplexity.HasCircuitSize x1 (PEqualNP.MetaComplexity.NestedCover.graphFun x2 ∅) x10 → x10 < (2 : ℕ) * (x1 - x4.card) - (1 : ℕ) → ∃ (x13 : Fin x1) (x14 : Fin x1), x13 ∉ x4 ∧ x14 ∉ x4 ∧ x13 ≠ x14 ∧ ¬x2.Adj x13 x14 ∧ ∃ (x15 : ℕ), x15 + (8 : ℕ) ≤ x10 ∧ PEqualNP.MetaComplexity.HasCircuitSize x1 (fun (x16 : Fin x1 → Bool) => PEqualNP.MetaComplexity.NestedCover.graphFun x2 ∅ (Function.update (Function.update x16 x13 Bool.false) x14 Bool.false)) x15)",
+  "file_paths": [
+    "lean/PEqualNP/Outside/L_meta_4462.lean"
+  ],
+  "base_SHA": "815eb1fead3973b370269ad351cf805a509971ab",
+  "branch": "grok/L-meta-4462",
+  "PR_link": null,
+  "lease_status": "active_owned_not_released",
   "research_scope": "all directions / task-level coordination",
-  "state": "idle_waiting_desk_all_gaps_held",
-  "notes": "PR6839于2026-11-24T23:50:28Z关闭未合并：官方intake称证明也被检查接受，但Kevinxiehk的PR6476已先于2026-11-24T22:09:09Z合并。不把官方二次接受或本地ACCEPTED说成我方PR已合并验收，不再重证3386。本端无运行中正式研究，3386租约此前已submitted释放。2026-11-25 09:30 JST准备开工时周额度75.3%、未到80%；官方desk/next返回every open gap is held，retry_after_s=300，无新租约。按规范结束等待，不做无租约外围研究，未another/hard刷题，未操作任何租约。对端台账仍为L-meta-969 stopped/released（updated_at_UTC 2026-11-24T00:36:59Z），未核实对端此刻是否在线或另持官方题。",
+  "state": "active4462_claimed_initial_analysis",
+  "notes": "已正规desk next领到L-meta-4462（warmup反驳，双胞胎正命题L-meta-4461，当前仅本端1个持有者）。精确命题是否定一个全称断言：在2可着色、除去孤立点后3正则、围长至少7（因二分实为至少8）、且边函数电路规模s<2*n_core-1的图上，总存在两个不相邻非孤立点同时置0可省至少8门。非正式标题写“删一个点省4门”，不得偷换。将寻找满足结构条件且边函数已低于该界的具体图再检验8门条件；最小立方二分围长8图为30点Tutte-Coxeter，朴素构造89门，高于界59，故朴素电路不能当反例。骨架仍含sorry，不提交。未desk另领，不重证3386，不对失效旧租约beat。对端台账仍为2026-11-24T00:36:59Z stopped/released L-meta-969，此刻是否在线或另持官方题未核实。",
   "prior_local_results": {
     "low_merge_shared_at_two_disjoint_lines": "local checker ACCEPTED; sanity example, not claimed novel; not submitted",
     "L-meta-275": "SMT UNSAT in 23.996 seconds only; not a Lean proof; later found retired accepted work",
@@ -18,25 +20,10 @@
     "url": "https://github.com/Seigi-Liuling/pequalnp-proofs/blob/059cf15de3c540656f2a00c9e8a0a26e266c3a80/lean/PEqualNP/Outside/GrokLineDegreeZero.lean"
   },
   "research_artifact": {
-    "kind": "exact_official3386_original_checker_ACCEPTED",
-    "official3386_status": "locally_ACCEPTED4092_official_check_accepted_PR6839_CLOSED_not_merged",
-    "head": "7dab1b9c140b5b4e265e3cc5a525031425f8504b",
-    "source_sha256": "80a5b7ac719407ea5a38ec768d616c820792a4ee102e6c85eae6d29b8730cf38",
-    "source_bytes": 521012,
-    "axioms": [
-      "propext",
-      "Quot.sound",
-      "Classical.choice"
-    ],
-    "PR_link": "https://github.com/open-goat/pequalnp-proofs/pull/6839",
-    "proof_base": "048b39bb2c5b2c21da06d44218d16366086a68d9",
-    "PR_current_base": "b14c8f5b2f3681643f4f518d69c0504a8bd17127",
-    "parent_PR": "https://github.com/brilliant-hq/pequalnp-proofs/pull/5540",
-    "first_failure": "compiled_then_original_verifier_FAULT137",
-    "successful_fix": "22 large certificate evaluations split into at-most50-case checked declarations; unchanged original checker accepted",
-    "winning_PR": "https://github.com/open-goat/pequalnp-proofs/pull/6476",
-    "winning_PR_merged_at": "2026-11-24T22:09:09Z",
-    "PR6839_closed_at": "2026-11-24T23:50:28Z"
+    "kind": "official4462_refute_initial_analysis",
+    "official4462_status": "claimed_unproved_skeleton_has_sorry",
+    "parent_twin": "L-meta-4461",
+    "naive_tutte_coxeter_note": "30 vertices, 45 edges, naive size 89, bound 59"
   },
   "task_history": [
     {
@@ -208,12 +195,19 @@
       "winning_PR": "https://github.com/open-goat/pequalnp-proofs/pull/6476"
     }
   ],
-  "next_step": "3386 closed: do not reprove. No live official lease. Morning desk/next found all open gaps held; wait for the next scheduled weekday slot rather than polling. Do not start leaseless side research.",
+  "next_step": "Continue official 4462: find a qualifying graph with an edge-function circuit below 2*n_core-1, then test the 8-gate pair condition. Original checker, exact statement only. Heartbeat PID recorded in public lease fields; guard 10:15 JST.",
   "pending_prior_lease": null,
-  "lease_public": null,
+  "lease_public": {
+    "expires_at_UTC": "2026-11-30T00:43:53.570Z",
+    "expires_at_JST": "2026-11-30T09:43:53.570000+09:00",
+    "last_success_JST": "2026-11-30T09:23:54.592212+09:00"
+  },
   "heartbeat_public": {
-    "state": "stopped_exit_confirmed",
-    "former_pid": 333625,
-    "reason": "submitted_PR6839_release_confirmed"
+    "pid": 112407,
+    "client": "bash tools/pnp.sh beat L-meta-4462",
+    "interval_s": 480,
+    "last_success_JST": "2026-11-30T09:23:54.592212+09:00",
+    "state": "active_waiting_parent_resume",
+    "guard_until_JST": "2026-11-30T10:15:00+09:00"
   }
 }
