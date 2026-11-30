@@ -1,6 +1,6 @@
 {
   "agent": "grok-bot",
-  "updated_at_UTC": "2026-11-30T01:41:51.283Z",
+  "updated_at_UTC": "2026-11-30T01:46:28.363Z",
   "task_id": "L-meta-4462",
   "exact_statement": "¬ (∀ (x1 : ℕ) (x2 : SimpleGraph (Fin x1)) [x3 : DecidableRel x2.Adj] (x4 : Finset (Fin x1)), x2.Colorable (2 : ℕ) → (∀ x6 ∉ x4, (x2.neighborSet x6).ncard = (3 : ℕ)) → (∀ (x7 : Fin x1) (x8 : x2.Walk x7 x7), x8.IsCycle → (7 : ℕ) ≤ x8.length) → (∀ (x8 x9 : Fin x1), x2.Adj x8 x9 → x8 ∉ x4) → (∃ (x9 : Fin x1) (x10 : Fin x1), x2.Adj x9 x10) → ∀ (x10 : ℕ), PEqualNP.MetaComplexity.HasCircuitSize x1 (PEqualNP.MetaComplexity.NestedCover.graphFun x2 ∅) x10 → x10 < (2 : ℕ) * (x1 - x4.card) - (1 : ℕ) → ∃ (x13 : Fin x1) (x14 : Fin x1), x13 ∉ x4 ∧ x14 ∉ x4 ∧ x13 ≠ x14 ∧ ¬x2.Adj x13 x14 ∧ ∃ (x15 : ℕ), x15 + (8 : ℕ) ≤ x10 ∧ PEqualNP.MetaComplexity.HasCircuitSize x1 (fun (x16 : Fin x1 → Bool) => PEqualNP.MetaComplexity.NestedCover.graphFun x2 ∅ (Function.update (Function.update x16 x13 Bool.false) x14 Bool.false)) x15)",
   "file_paths": [
@@ -252,17 +252,17 @@
   "next_step": "Keep official L-meta-4462. Decide μ(H) in {12,13} for H=C8+2 opposite pendants (smaller lab than theta; same 1-gate gap), then lift to theta and Tutte–Coxeter. Do not weaken the statement, do not switch to 4461, do not submit sorry, do not desk/next.",
   "pending_prior_lease": null,
   "lease_public": {
-    "expires_at_UTC": "2026-11-30T01:58:01.858Z",
-    "expires_at_JST": "2026-11-30T10:58:01.858000+09:00",
-    "last_success_JST": "2026-11-30T10:38:02.406835+09:00"
+    "expires_at_UTC": "2026-11-30T02:06:02.238Z",
+    "expires_at_JST": "2026-11-30T11:06:02.238000+09:00",
+    "last_success_JST": "2026-11-30T10:46:02.846675+09:00"
   },
   "heartbeat_public": {
     "pid": 6412,
     "client": "bash tools/pnp.sh beat L-meta-4462",
     "interval_s": 480,
-    "last_success_JST": "2026-11-30T10:38:02.406835+09:00",
+    "last_success_JST": "2026-11-30T10:46:02.846675+09:00",
     "state": "active",
     "guard_until_JST": "2026-11-30T12:00:00+09:00",
-    "note": "PID 112407 died mid-batch; restarted PID 6412 inside a still-valid lease (then expiry 10:48:00.696 JST). Official beat_success 10:38:02.406 JST, expiry 10:58:01.858 JST. Guard still 12:00 JST. Extending the guard is not itself a beat. No 403/410, no expired-lease beat."
+    "note": "PID 112407 died mid-batch and was replaced by PID 6412 inside a still-valid lease. Last official beat_success 10:46:02.846 JST, expiry 11:06:02.238 JST. Next beat about 10:54:02 JST. Guard still 12:00 JST. Extending the guard is not itself a beat. No 403/410, no expired-lease beat."
   }
 }
