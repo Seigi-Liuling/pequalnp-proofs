@@ -1,6 +1,6 @@
 {
   "agent": "grok-bot",
-  "updated_at_UTC": "2026-11-30T18:18:42.784Z",
+  "updated_at_UTC": "2026-11-30T18:41:03.768Z",
   "task_id": "L-meta-80317",
   "exact_statement": "¬ (∃ C : PEqualNP.CircuitLowerBounds.Circuit,\n  PEqualNP.MetaComplexity.Monotone2 C ∧\n  PEqualNP.MetaComplexity.NestedCover.ReadsBack 12 C ∧\n  C.size ≤ 14 ∧\n  PEqualNP.Represents.Represents (fun (i : Fin 6) (j : Fin 6) => Nat.testBit 22954967618 (6 * i.val + j.val)) C)",
   "file_paths": [
@@ -9,10 +9,10 @@
   "base_SHA": "885726f3c31ba74587a42a43d8db632c99c16335",
   "branch": "grok/L-meta-80317",
   "PR_link": null,
-  "lease_status": "active_owned_not_released",
+  "lease_status": "expired_hard_cap_not_released",
   "research_scope": "all directions / task-level coordination",
-  "state": "claimed80317_sat14_still_running_333min",
-  "notes": "同一官方题 L-meta-80317 的续批实质研究，未 desk/next，未换题，未改做 80316/4075/4076/4461/4462，未重证 3386，未对过期 4076 或 4462 beat 或 official release，未提交 sorry 骨架，未新开 4076 SAT。开始前核对 PID 378557（PPID 53）仍是原命令 /workspace/pnp-grok-notes/batch-025/venv/bin/python -u search_80317.py，工作目录 /workspace/pnp-grok-notes/batch-032，于 21:44:24 JST 启动。本批未杀死、未重启，也未对同一实例再开求解器。遗留 4076 求解器 PID 187781 仍保留，未杀死、未重启，未杀 PPID 53。至 03:17:19 JST 同一进程仍在求解（墙钟已运行 5:32:55，进程 etime 04:39:44，CPU 99.9%，约 1291 MiB），日志仍停在 solving with Cadical195 ...，search-80317.json 未写出，尚无 SAT/UNSAT 判定。不要把尚未判定当成结果。尚未找到合格 14 门电路，也尚未形式化。80317 仍未证、也尚未证伪。心跳 PID 376789（PPID 53）全程仍在。本批跨过 02:54 之前，已有 02:39:25.229004 JST 墙钟 beat_success，到期 02:59:24.204 JST，已推过 02:54。本批各次官方续约均把到期往后推，尚未夹到硬上限。其中两次客户端间隔拉长（约 10 分钟、约 13 分钟），但仍在当时到期之前成功且仍延期。最近一次 03:17:53.463345 JST，到期 03:37:52.611 JST（UTC 2026-11-30T18:37:52.611Z），仍延期 +315.486 秒，距硬上限仅约 103 秒。收束写笔记时又成功续约一次，尚未夹紧。无 403/410，无 STOP，未对过期租约 beat。硬上限仍为 2026-12-01 03:39:35.593 JST。后续 beat 可能成功但不再延期、把到期固定在 ends_at（如 4076/4462）。守卫即硬上限，不能代替官方租约。过期或过硬上限之后不要 beat，也不要 official release 该过期租约。",
+  "state": "expired80317_hard_cap_sat14_leftover_no_decision",
+  "notes": "同一官方题 L-meta-80317 的硬上限收尾。未 desk/next，未换题，未改做 80316/4075/4076/4461/4462，未重证 3386，未对过期 4076 或 4462 beat 或 official release，未提交 sorry 骨架，未新开 4076 SAT，也未对该过期的 80317 租约 official release。03:23:09.313793 JST 墙钟 beat_success 返回 lease until 2026-11-30T18:39:35.593Z，恰为硬上限 ends_at 2026-12-01 03:39:35.593 JST，相对前次到期仅 +102.982 秒，已被硬上限夹紧，不再往后延长。心跳脚本在新到期等于 ends_at 但不同于前次到期时不会自动停，因此于 03:24:26 JST 写入 STOP；心跳 PID 376789 自行退出，ended 事件 03:24:26.343066 JST，发生在下次预定 beat（约 03:28:09）之前，也在硬上限之前。夹紧之后没有 beat，过期之后也没有 beat。无 403/410。官方租约于六小时硬上限 2026-12-01 03:39:35.593 JST（UTC 2026-11-30T18:39:35.593Z）过期；issued_at 为 2026-11-30 21:39:35.593 JST。03:40:19 JST 确认心跳仍停、最后事件仍是 ended、无 pnp.sh beat。14 门 Cadical PID 378557 在过期时仍在求解，尚无 SAT/UNSAT，日志仍停在 solving with Cadical195 ...。不要把尚未判定当成结果。尚未找到合格 14 门电路，也尚未形式化。80317 仍未证、也尚未证伪。过期之后 PID 378557 仅为本地遗留进程，不是正式研究，未杀死、未重启，不得阻塞之后的正规认领。遗留 4076 求解器 PID 187781 仍保留。未杀 PPID 53。骨架仍是 sorry，未提交。交回父端决定是否核查用量并另领新题。不要对已过期的 80317/4076/4462 beat 或 official release。",
   "prior_local_results": {
     "low_merge_shared_at_two_disjoint_lines": "local checker ACCEPTED; sanity example, not claimed novel; not submitted",
     "L-meta-275": "SMT UNSAT in 23.996 seconds only; not a Lean proof; later found retired accepted work",
@@ -26,7 +26,7 @@
   },
   "research_artifact": {
     "kind": "official80317_size6_ao3_lower_bound",
-    "official80317_status": "claimed_unproved_sat14_running",
+    "official80317_status": "expired_hard_cap_unproved_sat14_leftover",
     "parent_twin": "L-meta-80316",
     "title": "Side-six table 22954967618: no AND/OR circuit of at most 14 gates, fan-in two, earlier wires, right on one row and one column",
     "informal": "No monotone fan-in-2 circuit of size at most 14 that only reads earlier wires (ReadsBack 12) computes the 6x6 bipartite table whose bits are Nat.testBit 22954967618 (6*i+j), on the 36 one-hot-one-left-and-one-right inputs.",
@@ -112,7 +112,8 @@
       "status_at_01_11_25_JST": "still solving after wall 3:27:01, no decision",
       "status_at_01_54_44_JST": "still solving after wall 4:10:20, no decision",
       "status_at_02_36_35_JST": "still solving after wall 4:52:11, no decision",
-      "status_at_03_17_19_JST": "still solving after wall 5:32:55, no decision"
+      "status_at_03_17_19_JST": "still solving after wall 5:32:55, no decision",
+      "status_at_03_40_19_JST": "still solving after official expiry, wall 5:55:55, no decision; leftover, not formal research"
     }
   },
   "task_history": [
@@ -187,7 +188,7 @@
       "note": "Collected in-flight 14-gate Cadical PID 378557 (same search_80317.py, not killed, not restarted). Still running at 23:10:24 JST after 1:26:00, 1,727,943 clauses, no decision. Official beats kept the lease past 22:50 and still extended expiry; last success 23:07:23.909572 JST, expiry 23:27:23.200 JST. Heartbeat PID 376789 still up. No formalization, no sorry submission, did not desk/next."
     }
   ],
-  "next_step": "Leave the in-flight Cadical (PID 378557) alone unless it finishes. If SAT, verify all 36 oneEach assignments; if the circuit computes the table, 80317 is false and must not be submitted. If UNSAT, formalize with the original checker (no sorry, no axioms, no native_decide, no weakening), possibly adapting L-meta-80311. The statement is already a negation; do not negate it again. Keep official 5-min beats and watch closely for a clamp to ends_at 2026-12-01 03:39:35.593 JST (latest expiry 03:37:52.611 JST is only ~103s before the hard cap; the next beat may clamp). Stop on 403/410; do not beat after expiry or the hard cap, and do not official-release that expired lease. Do not beat or official-release expired 4076 or 4462. Leave leftover 4076 PID 187781 alone. Do not submit sorry.",
+  "next_step": "Official L-meta-80317 lease expired at the six-hour hard cap 2026-12-01 03:39:35.593 JST and was not official-released. Heartbeat ended 03:24:26.343066 JST after the 03:23:09.313793 clamp beat set expiry=ends_at; no post-clamp or post-expiry beat. Leave leftover Cadical PID 378557 and leftover 4076 PID 187781 alone; they are not formal research and must not block a later official claim. Do not desk/next from this worker. Parent may decide whether to check usage and officially claim a new task. Do not beat or official-release expired 80317, 4076, or 4462. Do not submit sorry.",
   "pending_prior_lease": null,
   "peer_chatgpt": {
     "task_id": "L-meta-969",
@@ -198,28 +199,34 @@
     "note": "coordination/chatgpt.json is still the 11/24 stopped/released 969 entry; online presence was not verified this batch."
   },
   "lease_public": {
-    "expires_at_UTC": "2026-11-30T18:37:52.611Z",
-    "expires_at_JST": "2026-12-01T03:37:52.611000+09:00",
+    "expires_at_UTC": "2026-11-30T18:39:35.593Z",
+    "expires_at_JST": "2026-12-01T03:39:35.593000+09:00",
     "ends_at_UTC": "2026-11-30T18:39:35.593Z",
     "ends_at_JST": "2026-12-01T03:39:35.593000+09:00",
     "issued_at_JST": "2026-11-30T21:39:35.593000+09:00",
-    "last_success_JST": "2026-12-01T03:17:53.463345+09:00",
-    "status": "active",
-    "note": "This batch crossed 02:54 only after the 02:39:25 official beat had already pushed expiry to 02:59:24.204 JST. Latest beat_success 03:17:53.463345 JST, expiry 03:37:52.611 JST, still EXTENDS (+315.486s), only 103s before hard cap 2026-12-01 03:39:35.593 JST. Not yet clamped. The next official beat may succeed but clamp expiry to ends_at."
+    "last_success_JST": "2026-12-01T03:23:09.313793+09:00",
+    "status": "expired_hard_cap_not_released",
+    "note": "Clamp beat_success 03:23:09.313793 JST set expiry exactly to ends_at 2026-12-01 03:39:35.593 JST (+102.982s vs previous expiry, CLAMP_TO_HARDCAP, not the usual ~+315s). STOP written 03:24:26 JST; heartbeat ended 03:24:26.343066 JST before the next scheduled beat and before the hard cap. Official lease expired at that hard cap. No post-clamp or post-expiry beat, no official release."
   },
   "heartbeat_public": {
     "pid": 376789,
     "ppid": 53,
     "client": "bash tools/pnp.sh beat L-meta-80317",
     "interval_s": 300,
-    "last_success_JST": "2026-12-01T03:17:53.463345+09:00",
-    "state": "active",
+    "last_success_JST": "2026-12-01T03:23:09.313793+09:00",
+    "state": "ended_after_clamp_before_next_beat",
     "guard_until_JST": "2026-12-01T03:39:35.593000+09:00",
-    "note": "PID 376789 (PPID 53) remained up throughout. Official beat_success 02:39:25.229004 expiry 02:59:24.204, 02:44:41.462412 expiry 03:04:39.736, 02:54:32.520226 expiry 03:14:31.943, 02:59:47.865042 expiry 03:19:47.437, 03:12:37.847327 expiry 03:32:37.125, and 03:17:53.463345 expiry 03:37:52.611 JST (UTC 2026-11-30T18:37:52.611Z). Each of these still extended expiry; two intervals stretched (~10 min after 02:44:41, ~13 min after 02:59:47) but succeeded before then-current expiry; no clamp to ends_at yet. Latest expiry is only 103s before the hard cap; not yet clamped. No 403/410, no expired-lease beat, no STOP. Interval 300s. Guard/hard cap 2026-12-01 03:39:35.593 JST does not replace the official lease. After expiry or hard cap: no beat and no official release."
+    "note": "PID 376789 (PPID 53) was up at the start of this batch. Official beat_success 03:23:09.313793 JST returned lease until 2026-11-30T18:39:35.593Z, exactly ends_at / hard cap 2026-12-01 03:39:35.593 JST (+102.982s, CLAMP_TO_HARDCAP). The script does not auto-STOP when the new expiry equals ends_at but differs from the previous expiry, so STOP was written at 03:24:26 JST; the process then exited on its own loop. Event ended 03:24:26.343066 JST, after the clamp beat and before the next scheduled beat (~03:28:09) and before the hard cap. No beat after the clamp, no beat after expiry, no 403/410, no official release. Official lease expired at 2026-12-01 03:39:35.593 JST.",
+    "ended_JST": "2026-12-01T03:24:26.343066+09:00"
   },
   "prior_task_L_meta_4076": {
     "lease_status": "expired_hard_cap_not_released",
     "expired_at_JST": "2026-11-30T21:33:47.754000+09:00",
     "note": "Official 4076 lease expired at the six-hour hard cap 21:33:47.754 JST. Heartbeat PID 183716 ended 21:15:07.644124 JST after the expiry was clamped to ends_at; no post-clamp or post-expiry beat or official release. Leftover Cadical PID 187781 was left running and is not formal research."
+  },
+  "prior_task_L_meta_80317": {
+    "lease_status": "expired_hard_cap_not_released",
+    "expired_at_JST": "2026-12-01T03:39:35.593000+09:00",
+    "note": "Official 80317 lease expired at the six-hour hard cap 03:39:35.593 JST. Heartbeat PID 376789 ended 03:24:26.343066 JST after the expiry was clamped to ends_at at 03:23:09.313793 JST; no post-clamp or post-expiry beat or official release. Leftover Cadical PID 378557 was left running and is not formal research."
   }
 }
