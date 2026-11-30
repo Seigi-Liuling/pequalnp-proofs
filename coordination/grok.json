@@ -1,6 +1,6 @@
 {
   "agent": "grok-bot",
-  "updated_at_UTC": "2026-11-30T02:26:22.012Z",
+  "updated_at_UTC": "2026-11-30T02:34:17.493Z",
   "task_id": "L-meta-4462",
   "exact_statement": "¬ (∀ (x1 : ℕ) (x2 : SimpleGraph (Fin x1)) [x3 : DecidableRel x2.Adj] (x4 : Finset (Fin x1)), x2.Colorable (2 : ℕ) → (∀ x6 ∉ x4, (x2.neighborSet x6).ncard = (3 : ℕ)) → (∀ (x7 : Fin x1) (x8 : x2.Walk x7 x7), x8.IsCycle → (7 : ℕ) ≤ x8.length) → (∀ (x8 x9 : Fin x1), x2.Adj x8 x9 → x8 ∉ x4) → (∃ (x9 : Fin x1) (x10 : Fin x1), x2.Adj x9 x10) → ∀ (x10 : ℕ), PEqualNP.MetaComplexity.HasCircuitSize x1 (PEqualNP.MetaComplexity.NestedCover.graphFun x2 ∅) x10 → x10 < (2 : ℕ) * (x1 - x4.card) - (1 : ℕ) → ∃ (x13 : Fin x1) (x14 : Fin x1), x13 ∉ x4 ∧ x14 ∉ x4 ∧ x13 ≠ x14 ∧ ¬x2.Adj x13 x14 ∧ ∃ (x15 : ℕ), x15 + (8 : ℕ) ≤ x10 ∧ PEqualNP.MetaComplexity.HasCircuitSize x1 (fun (x16 : Fin x1 → Bool) => PEqualNP.MetaComplexity.NestedCover.graphFun x2 ∅ (Function.update (Function.update x16 x13 Bool.false) x14 Bool.false)) x15)",
   "file_paths": [
@@ -101,7 +101,8 @@
       "spider_3_3": "C(F,3∨6)<=8 UNSAT, C(F,1∨4)<=8 SAT; unique cover {0,2,5}",
       "P7": "C(F,0∨6)<=8 UNSAT in 37.87s, unique cover {1,3,5} excludes endpoints, so pendant-lift to H-5 does not apply in +1 form",
       "input_or_rigidity": "no-common-neighbour => C>=mu+1 on all decided small forests (P3-P6, spider_2_2, spider_3_3, P7); no counterexample",
-      "remaining_hole": "non-Shannon 12-gate circuit realising a tight L107 payment, especially at 5/7/8/10"
+      "remaining_hole": "non-Shannon 12-gate circuit realising a tight L107 payment, especially at 5/7/8/10",
+      "P7_plus_pendant": "C(F,0∨6)<=10 Cadical 180s and Glucose 120s hard-timeout, not decided; vertex 4 is in a min cover so a further lift to H-5 would be valid if UNSAT"
     },
     "mu_H_decided": false
   },
@@ -288,17 +289,17 @@
   "next_step": "Keep official L-meta-4462. Shannon-at-hub 12-gate family for H is closed. Close the remaining non-Shannon tight L107 payments (especially at 5/7/8/10 / H-5), then lift to theta and Tutte–Coxeter. Do not weaken, do not switch to 4461, do not submit sorry, do not desk/next.",
   "pending_prior_lease": null,
   "lease_public": {
-    "expires_at_UTC": "2026-11-30T02:46:04.596Z",
-    "expires_at_JST": "2026-11-30T11:46:04.596000+09:00",
-    "last_success_JST": "2026-11-30T11:26:06.478749+09:00"
+    "expires_at_UTC": "2026-11-30T02:54:05.682Z",
+    "expires_at_JST": "2026-11-30T11:54:05.682000+09:00",
+    "last_success_JST": "2026-11-30T11:34:06.878479+09:00"
   },
   "heartbeat_public": {
     "pid": 6412,
     "client": "bash tools/pnp.sh beat L-meta-4462",
     "interval_s": 480,
-    "last_success_JST": "2026-11-30T11:26:06.478749+09:00",
+    "last_success_JST": "2026-11-30T11:34:06.878479+09:00",
     "state": "active",
     "guard_until_JST": "2026-11-30T12:00:00+09:00",
-    "note": "PID 6412 (PPID 53) verified up this batch. Last official beat_success 11:26:06.478 JST, expiry 11:46:04.596 JST. Next beat about 11:34:06 JST. Guard still 12:00 JST. Extending the guard is not itself a beat. No 403/410, no expired-lease beat."
+    "note": "PID 6412 (PPID 53) verified up this batch. Last official beat_success 11:34:06.878 JST, expiry 11:54:05.682 JST. Next beat about 11:42:06 JST. Guard still 12:00 JST. If a later batch would cross 12:00, extend the guard inside a live lease and confirm a wall-clock beat. Extending the guard is not itself a beat. No 403/410, no expired-lease beat."
   }
 }
