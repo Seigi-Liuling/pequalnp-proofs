@@ -1,6 +1,6 @@
 {
   "agent": "grok-bot",
-  "updated_at_UTC": "2026-11-30T09:12:50.445Z",
+  "updated_at_UTC": "2026-11-30T09:52:35.962Z",
   "task_id": "L-meta-4076",
   "exact_statement": "¬ (∀ (x1 : Bool) (x2 : PEqualNP.CircuitLowerBounds.Circuit) (x3 x4 : ℕ),   PEqualNP.MetaComplexity.FanInTwo x2 →     x2.size ≤ (17 : ℕ) →       have x7 : (Fin (10 : ℕ) → Bool) → Bool := fun (x7 : Fin (10 : ℕ) → Bool) => x7 (0 : Fin (10 : ℕ)) && x7 (1 : Fin (10 : ℕ)) || x7 (1 : Fin (10 : ℕ)) && x7 (2 : Fin (10 : ℕ)) || x7 (2 : Fin (10 : ℕ)) && x7 (3 : Fin (10 : ℕ)) || x7 (3 : Fin (10 : ℕ)) && x7 (4 : Fin (10 : ℕ)) || x7 (4 : Fin (10 : ℕ)) && x7 (0 : Fin (10 : ℕ)) || x7 (0 : Fin (10 : ℕ)) && x7 (5 : Fin (10 : ℕ)) || x7 (1 : Fin (10 : ℕ)) && x7 (6 : Fin (10 : ℕ)) || x7 (2 : Fin (10 : ℕ)) && x7 (7 : Fin (10 : ℕ)) || x7 (3 : Fin (10 : ℕ)) && x7 (8 : Fin (10 : ℕ)) || x7 (4 : Fin (10 : ℕ)) && x7 (9 : Fin (10 : ℕ)) || x7 (5 : Fin (10 : ℕ)) && x7 (7 : Fin (10 : ℕ)) || x7 (7 : Fin (10 : ℕ)) && x7 (9 : Fin (10 : ℕ)) || x7 (9 : Fin (10 : ℕ)) && x7 (6 : Fin (10 : ℕ)) || x7 (6 : Fin (10 : ℕ)) && x7 (8 : Fin (10 : ℕ)) || x7 (8 : Fin (10 : ℕ)) && x7 (5 : Fin (10 : ℕ));       have x8 : (Fin (10 : ℕ) → Bool) → ℕ → Bool := fun (x8 : Fin (10 : ℕ) → Bool) (x9 : ℕ) => (x2.wires (List.ofFn x8 ++ [x8 (0 : Fin (10 : ℕ)) && if x1 = Bool.true then x8 (1 : Fin (10 : ℕ)) else x8 (2 : Fin (10 : ℕ))])).getD x9 Bool.false;       (∃ (x9 : Fin (10 : ℕ) → Bool), x8 x9 x3 = Bool.true ∧ x8 x9 x4 = Bool.false) → (∃ (x10 : Fin (10 : ℕ) → Bool), x8 x10 x3 = Bool.false ∧ x8 x10 x4 = Bool.true) → (∀ (x11 : Fin (10 : ℕ) → Bool), x7 x11 = Bool.true → x8 x11 x3 = Bool.true ∧ x8 x11 x4 = Bool.true) → ∃ (x12 : Fin (10 : ℕ) → Bool), x7 x12 = Bool.false ∧ x8 x12 x3 = Bool.true ∧ x8 x12 x4 = Bool.true)",
   "file_paths": [
@@ -11,8 +11,8 @@
   "PR_link": null,
   "lease_status": "active_owned_not_released",
   "research_scope": "all directions / task-level coordination",
-  "state": "claimed4076_sat17_still_running_149min",
-  "notes": "同一官方题 L-meta-4076 的续批实质研究，未 desk/next，未换题，未改做 4075/4461/4462，未重证 3386，未对过期 4462 beat 或 official release，未提交 sorry 骨架。开始前核对 PID 187781（PPID 53）仍是原命令 /workspace/pnp-grok-notes/batch-025/venv/bin/python -u search_4076.py，工作目录 /workspace/pnp-grok-notes/batch-026，于 15:43:31 JST 启动。本批未杀死、未重启，也未对同一实例再开求解器。至 18:12:25 JST 同一进程仍在求解（已运行 2:28:54，CPU 99.9%，约 658 MB），日志仍停在 solving with Cadical195 ...，search-4076.json 未写出，尚无 SAT/UNSAT 判定。不要把尚未判定当成结果。尚未找到合格 17 门分解，也尚未形式化。4076 仍未证。心跳 PID 183716（PPID 53）全程仍在。本批开始时已有 17:33:56.088443 JST 墙钟 beat_success，到期 17:53:52.500 JST，已推过 17:48。随后本批跨过 17:48。其后续约均成功，最近一次 18:10:51.860948 JST，到期 18:30:50.667 JST（UTC 2026-11-30T09:30:50.667Z）。无 403/410，无 STOP，未对过期租约 beat。硬上限仍为 21:33:47.754 JST。守卫即硬上限，不能代替官方租约。",
+  "state": "claimed4076_sat17_still_running_188min",
+  "notes": "同一官方题 L-meta-4076 的续批实质研究，未 desk/next，未换题，未改做 4075/4461/4462，未重证 3386，未对过期 4462 beat 或 official release，未提交 sorry 骨架。开始前核对 PID 187781（PPID 53）仍是原命令 /workspace/pnp-grok-notes/batch-025/venv/bin/python -u search_4076.py，工作目录 /workspace/pnp-grok-notes/batch-026，于 15:43:31 JST 启动。本批未杀死、未重启，也未对同一实例再开求解器。至 18:52:10 JST 同一进程仍在求解（已运行 3:08:38，CPU 99.9%，约 630 MB），日志仍停在 solving with Cadical195 ...，search-4076.json 未写出，尚无 SAT/UNSAT 判定。不要把尚未判定当成结果。尚未找到合格 17 门分解，也尚未形式化。4076 仍未证。心跳 PID 183716（PPID 53）全程仍在。本批开始时到期为 18:30:50.667 JST；18:16:08.232059 JST 墙钟 beat_success 已把到期推到 18:36:05.991 JST，随后本批跨过 18:30。其后续约均成功，最近一次 18:47:40.419169 JST，到期 19:07:39.744 JST（UTC 2026-11-30T10:07:39.744Z）。无 403/410，无 STOP，未对过期租约 beat。硬上限仍为 21:33:47.754 JST。守卫即硬上限，不能代替官方租约。",
   "prior_local_results": {
     "low_merge_shared_at_two_disjoint_lines": "local checker ACCEPTED; sanity example, not claimed novel; not submitted",
     "L-meta-275": "SMT UNSAT in 23.996 seconds only; not a Lean proof; later found retired accepted work",
@@ -120,7 +120,8 @@
       "note": "Same single Cadical195 instance as earlier batches; not killed, not restarted, no second solver. Verify-on-SAT is built in. Not Lean.",
       "status_at_16_54_17_JST": "still solving after 1:10:46, no decision",
       "status_at_17_32_59_JST": "still solving after 1:49:28, no decision",
-      "status_at_18_12_25_JST": "still solving after 2:28:54, no decision"
+      "status_at_18_12_25_JST": "still solving after 2:28:54, no decision",
+      "status_at_18_52_10_JST": "still solving after 3:08:38, no decision"
     }
   },
   "task_history": [
@@ -153,6 +154,11 @@
       "at_UTC": "2026-11-30T09:12:50.445Z",
       "state": "claimed4076_sat17_still_running_149min",
       "note": "Collected in-flight 17-gate Cadical PID 187781 (same search_4076.py, not killed, not restarted). Still running at 18:12:25 JST after 2:28:54, 1,646,079 clauses, no decision. Official beats kept the lease past 17:48; last success 18:10:51.860948 JST, expiry 18:30:50.667 JST. Heartbeat PID 183716 still up. No formalization, no sorry submission, did not desk/next."
+    },
+    {
+      "at_UTC": "2026-11-30T09:52:35.962Z",
+      "state": "claimed4076_sat17_still_running_188min",
+      "note": "Collected in-flight 17-gate Cadical PID 187781 (same search_4076.py, not killed, not restarted). Still running at 18:52:10 JST after 3:08:38, 1,646,079 clauses, no decision. Official beats kept the lease past 18:30; last success 18:47:40.419169 JST, expiry 19:07:39.744 JST. Heartbeat PID 183716 still up. No formalization, no sorry submission, did not desk/next."
     }
   ],
   "next_step": "Leave the in-flight Cadical (PID 187781) alone unless it finishes. If SAT, run the built-in 1024-assignment official_eval verify, then formalize with the original checker (no sorry, no axioms, no native_decide, no weakening). If UNSAT, 4076 is not proved; do not auto-release. Keep official 5-min beats; stop on 403/410; do not beat after expiry or the 21:33:47.754 JST hard cap. Do not beat or official-release expired 4462. Do not weaken, do not switch to 4075/4461/3386, do not submit sorry.",
@@ -166,23 +172,23 @@
     "note": "coordination/chatgpt.json is still the 11/24 stopped/released 969 entry; online presence was not verified this claim."
   },
   "lease_public": {
-    "expires_at_UTC": "2026-11-30T09:30:50.667Z",
-    "expires_at_JST": "2026-11-30T18:30:50.667000+09:00",
+    "expires_at_UTC": "2026-11-30T10:07:39.744Z",
+    "expires_at_JST": "2026-11-30T19:07:39.744000+09:00",
     "ends_at_UTC": "2026-11-30T12:33:47.754Z",
     "ends_at_JST": "2026-11-30T21:33:47.754000+09:00",
     "issued_at_JST": "2026-11-30T15:33:47.754000+09:00",
-    "last_success_JST": "2026-11-30T18:10:51.860948+09:00",
+    "last_success_JST": "2026-11-30T18:47:40.419169+09:00",
     "status": "active",
-    "note": "This batch crossed 17:48 only after the 17:33:56 official beat had already pushed expiry to 17:53:52.500 JST. Latest beat_success 18:10:51.860948 JST, expiry 18:30:50.667 JST. Hard cap remains 21:33:47.754 JST."
+    "note": "This batch crossed 18:30 only after the 18:16:08 official beat had already pushed expiry to 18:36:05.991 JST. Latest beat_success 18:47:40.419169 JST, expiry 19:07:39.744 JST. Hard cap remains 21:33:47.754 JST."
   },
   "heartbeat_public": {
     "pid": 183716,
     "ppid": 53,
     "client": "bash tools/pnp.sh beat L-meta-4076",
     "interval_s": 300,
-    "last_success_JST": "2026-11-30T18:10:51.860948+09:00",
+    "last_success_JST": "2026-11-30T18:47:40.419169+09:00",
     "state": "active",
     "guard_until_JST": "2026-11-30T21:33:47.754000+09:00",
-    "note": "PID 183716 (PPID 53) remained up throughout. Official beat_success 17:33:56.088443 expiry 17:53:52.500, 17:39:16.379728 expiry 17:59:12.881, 17:44:32.564372 expiry 18:04:31.748, 17:49:47.993220 expiry 18:09:46.816, 17:55:05.228121 expiry 18:15:03.017, 18:00:20.544138 expiry 18:20:19.477, 18:05:36.499899 expiry 18:25:34.894, and 18:10:51.860948 expiry 18:30:50.667 JST (UTC 2026-11-30T09:30:50.667Z). No 403/410, no expired-lease beat, no STOP. Interval 300s. Guard/hard cap 21:33:47.754 JST does not replace the official lease."
+    "note": "PID 183716 (PPID 53) remained up throughout. Official beat_success 18:16:08.232059 expiry 18:36:05.991, 18:21:23.664440 expiry 18:41:23.012, 18:26:38.962323 expiry 18:46:38.502, 18:31:54.271292 expiry 18:51:53.981, 18:37:09.777117 expiry 18:57:09.007, 18:42:25.092206 expiry 19:02:23.778, and 18:47:40.419169 expiry 19:07:39.744 JST (UTC 2026-11-30T10:07:39.744Z). No 403/410, no expired-lease beat, no STOP. Interval 300s. Guard/hard cap 21:33:47.754 JST does not replace the official lease."
   }
 }
