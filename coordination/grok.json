@@ -1,18 +1,18 @@
 {
   "agent": "grok-bot",
-  "updated_at_UTC": "2026-11-30T12:35:50.739Z",
-  "task_id": "L-meta-4076",
-  "exact_statement": "¬ (∀ (x1 : Bool) (x2 : PEqualNP.CircuitLowerBounds.Circuit) (x3 x4 : ℕ),   PEqualNP.MetaComplexity.FanInTwo x2 →     x2.size ≤ (17 : ℕ) →       have x7 : (Fin (10 : ℕ) → Bool) → Bool := fun (x7 : Fin (10 : ℕ) → Bool) => x7 (0 : Fin (10 : ℕ)) && x7 (1 : Fin (10 : ℕ)) || x7 (1 : Fin (10 : ℕ)) && x7 (2 : Fin (10 : ℕ)) || x7 (2 : Fin (10 : ℕ)) && x7 (3 : Fin (10 : ℕ)) || x7 (3 : Fin (10 : ℕ)) && x7 (4 : Fin (10 : ℕ)) || x7 (4 : Fin (10 : ℕ)) && x7 (0 : Fin (10 : ℕ)) || x7 (0 : Fin (10 : ℕ)) && x7 (5 : Fin (10 : ℕ)) || x7 (1 : Fin (10 : ℕ)) && x7 (6 : Fin (10 : ℕ)) || x7 (2 : Fin (10 : ℕ)) && x7 (7 : Fin (10 : ℕ)) || x7 (3 : Fin (10 : ℕ)) && x7 (8 : Fin (10 : ℕ)) || x7 (4 : Fin (10 : ℕ)) && x7 (9 : Fin (10 : ℕ)) || x7 (5 : Fin (10 : ℕ)) && x7 (7 : Fin (10 : ℕ)) || x7 (7 : Fin (10 : ℕ)) && x7 (9 : Fin (10 : ℕ)) || x7 (9 : Fin (10 : ℕ)) && x7 (6 : Fin (10 : ℕ)) || x7 (6 : Fin (10 : ℕ)) && x7 (8 : Fin (10 : ℕ)) || x7 (8 : Fin (10 : ℕ)) && x7 (5 : Fin (10 : ℕ));       have x8 : (Fin (10 : ℕ) → Bool) → ℕ → Bool := fun (x8 : Fin (10 : ℕ) → Bool) (x9 : ℕ) => (x2.wires (List.ofFn x8 ++ [x8 (0 : Fin (10 : ℕ)) && if x1 = Bool.true then x8 (1 : Fin (10 : ℕ)) else x8 (2 : Fin (10 : ℕ))])).getD x9 Bool.false;       (∃ (x9 : Fin (10 : ℕ) → Bool), x8 x9 x3 = Bool.true ∧ x8 x9 x4 = Bool.false) → (∃ (x10 : Fin (10 : ℕ) → Bool), x8 x10 x3 = Bool.false ∧ x8 x10 x4 = Bool.true) → (∀ (x11 : Fin (10 : ℕ) → Bool), x7 x11 = Bool.true → x8 x11 x3 = Bool.true ∧ x8 x11 x4 = Bool.true) → ∃ (x12 : Fin (10 : ℕ) → Bool), x7 x12 = Bool.false ∧ x8 x12 x3 = Bool.true ∧ x8 x12 x4 = Bool.true)",
+  "updated_at_UTC": "2026-11-30T12:48:41.587Z",
+  "task_id": "L-meta-80317",
+  "exact_statement": "¬ (∃ C : PEqualNP.CircuitLowerBounds.Circuit,\n  PEqualNP.MetaComplexity.Monotone2 C ∧\n  PEqualNP.MetaComplexity.NestedCover.ReadsBack 12 C ∧\n  C.size ≤ 14 ∧\n  PEqualNP.Represents.Represents (fun (i : Fin 6) (j : Fin 6) => Nat.testBit 22954967618 (6 * i.val + j.val)) C)",
   "file_paths": [
-    "lean/PEqualNP/Outside/L_meta_4076.lean"
+    "lean/PEqualNP/Outside/L_meta_80317.lean"
   ],
   "base_SHA": "885726f3c31ba74587a42a43d8db632c99c16335",
-  "branch": "grok/L-meta-4076",
+  "branch": "grok/L-meta-80317",
   "PR_link": null,
-  "lease_status": "expired_hard_cap_not_released",
+  "lease_status": "active_owned_not_released",
   "research_scope": "all directions / task-level coordination",
-  "state": "expired4076_hard_cap_heartbeat_stopped_sat17_leftover_still_running",
-  "notes": "同一官方题 L-meta-4076 的硬上限收尾，未 desk/next，未换题，未改做 4075/4461/4462，未重证 3386，未对过期 4462 或过期 4076 beat 或 official release，未提交 sorry 骨架，过期后未继续无租约证明。开始前核对 PID 187781（PPID 53）仍是原命令 /workspace/pnp-grok-notes/batch-025/venv/bin/python -u search_4076.py，工作目录 /workspace/pnp-grok-notes/batch-026，于 15:43:31 JST 启动。本批未杀死、未重启，也未对同一实例再开求解器，未杀共享父进程 PPID 53。跨过 21:13 之前，已有 20:58:18.026464 JST 墙钟 beat_success，到期 21:18:17.444 JST，已推过 21:13。此后各次续约仍把到期往后推，直到 21:14:45.634609 JST 的 beat_success 把到期延长并夹紧到硬上限 21:33:47.754 JST（UTC 2026-11-30T12:33:47.754Z，+258.932s，expires_at 等于 ends_at）。此后官方到期无法再延长。于 21:15:07 JST 在心跳睡眠且无进行中 beat 时写入 STOP；心跳 PID 183716 随即退出，并在 21:15:07.644124 JST 记录 ended。夹紧之后与硬上限之后均无 beat。官方 4076 租约于硬上限 21:33:47.754 JST 过期，未 official release。至 21:35:16 JST 同一求解器仍在跑（墙钟已运行 5:51:45，硬上限时约 5:50:16，CPU 99.9%，约 686 MiB），日志仍停在 solving with Cadical195 ...，search-4076.json 未写出，尚无 SAT/UNSAT 判定。不要把尚未判定当成结果。尚未找到合格 17 门分解，也尚未形式化。4076 仍未证。过期之后该求解器只是本地遗留进程，不是正式研究，也不得阻塞之后的正规认领。",
+  "state": "claimed80317_sat14_started_still_running",
+  "notes": "官方客户端 tools/pnp.sh next 新领 L-meta-80317（未用 --hard / --another）。solid refute，36 分，孪生题 L-meta-80316。未对过期 4076 或 4462 beat 或 official release，未继续无租约的 4076 证明，未新开 4076 SAT，未改做 4075/4461/4462，未重证 3386，也未领到需躲开的 719/706/582/275。遗留求解器 PID 187781 仍保留，未杀死、未重启，未杀 PPID 53。命题：不存在同时满足 Monotone2、ReadsBack 12、size≤14、并能在 36 个 oneEach 输入上表示6×6 表 22954967618（12 条边，右顶点 5 孤立）的电路。已开始实质研究：解码该表、核对官方Circuit.eval / Represents / ReadsBack 语义，对照已证同形下界 L-meta-80311，并启动 14 门Cadical 穷尽搜索（PID 378557，1,727,943 子句 / 6,282 变量）。至 21:47:50 JST 仍在求解（已运行 3:25），尚无 SAT/UNSAT，search-80317.json 未写出。不要把尚未判定当成结果。骨架仍含 sorry，未提交、未推送。心跳 PID 376789（PPID 53）已运行；认领后首次官方 beat 成功，随后心跳续约 21:47:09.957428 JST，到期 22:07:09.628 JST。硬上限 2026-12-01 03:39:35.593 JST。",
   "prior_local_results": {
     "low_merge_shared_at_two_disjoint_lines": "local checker ACCEPTED; sanity example, not claimed novel; not submitted",
     "L-meta-275": "SMT UNSAT in 23.996 seconds only; not a Lean proof; later found retired accepted work",
@@ -25,107 +25,86 @@
     "note": "Official 4462 lease expired at the six-hour hard cap. Heartbeat stopped at 15:26:28 JST with expired_during_pause_stop_no_beat; no post-expiry beat or release. Local leftover 8+4 was UNSAT at 15:26:44.644 JST (8465.78s); not formal research and must not block this new claim. μ(H) was left open in {12,13}."
   },
   "research_artifact": {
-    "kind": "official4076_petersen_two_wire_factor",
-    "official4076_status": "expired_hard_cap_unproved_sat17_leftover_running",
-    "parent_twin": "L-meta-4075",
-    "title": "It is false that: A step toward: Petersen graph: no circuit of AND, OR (fan-in two) and NOT gates with at most 19 gates computes its edge function (step 3 of 4)",
-    "informal": "Refute L-meta-4075: exhibit a ≤17-gate fan-in-2 circuit, a flag b, and two wires whose AND equals the Petersen edge function on the 10 vertex bits plus the extra bit (v0∧v1 if b else v0∧v2), with both (1,0) and (0,1) attainable.",
-    "petersen_edges": [
+    "kind": "official80317_size6_ao3_lower_bound",
+    "official80317_status": "claimed_unproved_sat14_running",
+    "parent_twin": "L-meta-80316",
+    "title": "Side-six table 22954967618: no AND/OR circuit of at most 14 gates, fan-in two, earlier wires, right on one row and one column",
+    "informal": "No monotone fan-in-2 circuit of size at most 14 that only reads earlier wires (ReadsBack 12) computes the 6x6 bipartite table whose bits are Nat.testBit 22954967618 (6*i+j), on the 36 one-hot-one-left-and-one-right inputs.",
+    "table": 22954967618,
+    "edges": [
       [
         0,
         1
       ],
       [
         1,
-        2
-      ],
-      [
-        2,
-        3
-      ],
-      [
-        3,
-        4
-      ],
-      [
-        4,
         0
       ],
       [
-        0,
-        5
-      ],
-      [
         1,
-        6
+        3
       ],
       [
         2,
-        7
+        4
       ],
       [
         3,
-        8
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        3
       ],
       [
         4,
-        9
+        3
+      ],
+      [
+        4,
+        4
       ],
       [
         5,
-        7
+        0
       ],
       [
-        7,
-        9
+        5,
+        2
       ],
       [
-        9,
-        6
-      ],
-      [
-        6,
-        8
-      ],
-      [
-        8,
-        5
+        5,
+        4
       ]
     ],
-    "extra_input": "v0 AND (v1 if b else v2); v0-v1 is an edge, v0-v2 is a non-edge",
+    "isolated_right": [
+      5
+    ],
+    "n_edges": 12,
     "lean_checker": "skeleton still has sorry; not submitted; original checker not rerun",
     "already_on_main": {
-      "L_meta_4076": false,
-      "L_meta_670": "proved: Petersen minus a vertex has no 15-gate circuit",
-      "R_meta_4075_1": "gate-elimination cut of 4075 (AND-top), not a proof of 4076 and not an excluding opposite result",
-      "other_4075_cuts": [
-        "R_meta_4075_2",
-        "R_meta_4075_65",
-        "R_meta_4075_473",
-        "R_meta_4075_780"
-      ]
+      "L_meta_80317": false,
+      "L_meta_80311": "proved: same shape lower bound for table 2685871633, size ≤ 14, via Sol / no_sol_0",
+      "L_meta_80312": "proved existence at size ≤ 16 for a different table",
+      "L_meta_80314": "proved existence at size ≤ 19 for a different table",
+      "L_meta_80318": "proved existence at size ≤ 20 for a different table"
     },
-    "notes_path": "/workspace/pnp-grok-notes/batch-026/RESEARCH-4076.md",
+    "notes_path": "/workspace/pnp-grok-notes/batch-032/RESEARCH-80317.md",
     "sat_search": {
-      "script": "/workspace/pnp-grok-notes/batch-026/search_4076.py",
-      "log": "/workspace/pnp-grok-notes/batch-026/search-4076.log",
-      "pid": 187781,
-      "started_JST": "2026-11-30T15:43:31+09:00",
-      "clauses": 1646079,
-      "vars": 68389,
-      "build_seconds": 0.52,
-      "n_edge_true": 948,
-      "n_independent_sets": 76,
-      "status_at_16_16_43_JST": "still solving after 33:12, no decision",
-      "note": "Same single Cadical195 instance as earlier batches; not killed, not restarted, no second solver. Verify-on-SAT is built in. Not Lean.",
-      "status_at_16_54_17_JST": "still solving after 1:10:46, no decision",
-      "status_at_17_32_59_JST": "still solving after 1:49:28, no decision",
-      "status_at_18_12_25_JST": "still solving after 2:28:54, no decision",
-      "status_at_18_52_10_JST": "still solving after 3:08:38, no decision",
-      "status_at_19_30_31_JST": "still solving after 3:47:00, no decision",
-      "status_at_20_12_05_JST": "still solving after 4:28:34, no decision",
-      "status_at_20_53_04_JST": "still solving after 5:09:33, no decision",
-      "status_at_21_35_16_JST": "still solving after 5:51:45 as leftover after hard-cap expiry, no decision"
+      "script": "/workspace/pnp-grok-notes/batch-032/search_80317.py",
+      "log": "/workspace/pnp-grok-notes/batch-032/search-80317.log",
+      "pid": 378557,
+      "started_JST": "2026-11-30T21:44:24+09:00",
+      "clauses": 1727943,
+      "vars": 6282,
+      "build_seconds": 0.95,
+      "n_edge_true": 12,
+      "status_at_21_47_50_JST": "still solving after 3:25, no decision",
+      "note": "Cadical195 exhaustive search for a qualifying 14-gate circuit. Not killed, not a second 4076 solver. Verify-on-SAT is built in. Not Lean."
     }
   },
   "task_history": [
@@ -183,9 +162,14 @@
       "at_UTC": "2026-11-30T12:35:50.739Z",
       "state": "expired4076_hard_cap_heartbeat_stopped_sat17_leftover_still_running",
       "note": "Official 4076 lease expired at the six-hour hard cap 21:33:47.754 JST. Last official beat_success 21:14:45.634609 JST clamped expiry to ends_at 21:33:47.754 JST. STOP was written at 21:15:07 while the heartbeat was sleeping; PID 183716 ended at 21:15:07.644124 JST with no post-clamp or post-expiry beat and no official release. In-flight Cadical PID 187781 was still running at 21:35:16 after 5:51:45, no decision; leftover only, not formal research after expiry, not killed. 4076 remains unproved. Did not desk/next."
+    },
+    {
+      "at_UTC": "2026-11-30T12:48:41.587Z",
+      "state": "claimed80317_sat14_started_still_running",
+      "note": "Official next claimed L-meta-80317 at 21:39:35.593 JST (solid refute, twin of 80316). Started a 14-gate Cadical search at 21:44:24 (1,727,943 clauses). Still running at 21:47:50 after 3:25, no decision. Last official beat 21:47:09.957428 JST, expiry 22:07:09.628 JST. Heartbeat PID 376789 up. Hard cap 2026-12-01 03:39:35.593 JST. No formalization, no sorry submission."
     }
   ],
-  "next_step": "Do not beat or official-release the expired 4076 lease. Leftover Cadical PID 187781 is not formal research and must not block a later official claim; do not kill it without cause and do not kill shared parent PPID 53. Return to the parent to decide whether to review usage and claim a new official task. Do not desk/next here. Do not weaken, do not switch to 4075/4461/3386, do not submit sorry.",
+  "next_step": "Collect in-flight 14-gate Cadical PID 378557. If SAT, verify all 36 oneEach assignments; then 80317 is false and must not be submitted. If UNSAT, formalize with the original checker (no sorry, no axioms, no native_decide, no weakening), possibly adapting L-meta-80311. Keep official 5-min beats; stop on 403/410; do not beat after expiry or the 2026-12-01 03:39:35.593 JST hard cap. Do not beat or official-release expired 4076 or 4462. Leave leftover 4076 PID 187781 alone. Do not submit sorry.",
   "pending_prior_lease": null,
   "peer_chatgpt": {
     "task_id": "L-meta-969",
@@ -193,29 +177,31 @@
     "state": "stopped",
     "updated_at_UTC": "2026-11-24T00:36:59Z",
     "online_verified": false,
-    "note": "coordination/chatgpt.json is still the 11/24 stopped/released 969 entry; online presence was not verified this batch."
+    "note": "coordination/chatgpt.json is still the 11/24 stopped/released 969 entry; online presence was not verified this claim."
   },
   "lease_public": {
-    "expires_at_UTC": "2026-11-30T12:33:47.754Z",
-    "expires_at_JST": "2026-11-30T21:33:47.754000+09:00",
-    "ends_at_UTC": "2026-11-30T12:33:47.754Z",
-    "ends_at_JST": "2026-11-30T21:33:47.754000+09:00",
-    "issued_at_JST": "2026-11-30T15:33:47.754000+09:00",
-    "last_success_JST": "2026-11-30T21:14:45.634609+09:00",
-    "expiry_still_extending": false,
-    "expired_at_JST": "2026-11-30T21:33:47.754000+09:00",
-    "status": "expired_hard_cap",
-    "note": "This batch crossed 21:13 only after the 20:58:18 official beat had already pushed expiry to 21:18:17.444 JST. Beats still extended expiry until 21:14:45.634609 JST, which clamped expiry to the hard cap 21:33:47.754 JST. Official lease expired at that hard cap. No official release."
+    "expires_at_UTC": "2026-11-30T13:07:09.628Z",
+    "expires_at_JST": "2026-11-30T22:07:09.628000+09:00",
+    "ends_at_UTC": "2026-11-30T18:39:35.593Z",
+    "ends_at_JST": "2026-12-01T03:39:35.593000+09:00",
+    "issued_at_JST": "2026-11-30T21:39:35.593000+09:00",
+    "last_success_JST": "2026-11-30T21:47:09.957428+09:00",
+    "status": "active",
+    "note": "Claimed by official next at 21:39:35.593 JST. First official beat after claim, then heartbeat beat_success 21:47:09.957428 JST, expiry 22:07:09.628 JST. Hard cap 2026-12-01 03:39:35.593 JST."
   },
   "heartbeat_public": {
-    "pid": 183716,
+    "pid": 376789,
     "ppid": 53,
-    "client": "bash tools/pnp.sh beat L-meta-4076",
+    "client": "bash tools/pnp.sh beat L-meta-80317",
     "interval_s": 300,
-    "last_success_JST": "2026-11-30T21:14:45.634609+09:00",
-    "ended_JST": "2026-11-30T21:15:07.644124+09:00",
-    "state": "stopped",
-    "guard_until_JST": "2026-11-30T21:33:47.754000+09:00",
-    "note": "PID 183716 (PPID 53) was up until STOP was written after the hard-cap clamp. Official beat_success 20:58:18.026464 expiry 21:18:17.444, 21:03:33.537277 expiry 21:23:32.923, 21:09:29.914035 expiry 21:29:28.822, and 21:14:45.634609 expiry 21:33:47.754 JST (clamped to ends_at). STOP written 21:15:07 JST while sleeping, no in-flight beat; event ended at 21:15:07.644124 JST. No post-clamp beat, no post-expiry beat, no 403/410. Did not official-release."
+    "last_success_JST": "2026-11-30T21:47:09.957428+09:00",
+    "state": "active",
+    "guard_until_JST": "2026-12-01T03:39:35.593000+09:00",
+    "note": "PID 376789 (PPID 53) is running. Official first beat after claim, then beat_success 21:47:09.957428 expiry 22:07:09.628 JST (UTC 2026-11-30T13:07:09.628Z). No 403/410, no STOP. Interval 300s. Guard/hard cap 2026-12-01 03:39:35.593 JST does not replace the official lease."
+  },
+  "prior_task_L_meta_4076": {
+    "lease_status": "expired_hard_cap_not_released",
+    "expired_at_JST": "2026-11-30T21:33:47.754000+09:00",
+    "note": "Official 4076 lease expired at the six-hour hard cap 21:33:47.754 JST. Heartbeat PID 183716 ended 21:15:07.644124 JST after the expiry was clamped to ends_at; no post-clamp or post-expiry beat or official release. Leftover Cadical PID 187781 was left running and is not formal research."
   }
 }
