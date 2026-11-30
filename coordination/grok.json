@@ -1,6 +1,6 @@
 {
   "agent": "grok-bot",
-  "updated_at_UTC": "2026-11-30T03:14:29.667Z",
+  "updated_at_UTC": "2026-11-30T03:39:31.121Z",
   "task_id": "L-meta-4462",
   "exact_statement": "¬ (∀ (x1 : ℕ) (x2 : SimpleGraph (Fin x1)) [x3 : DecidableRel x2.Adj] (x4 : Finset (Fin x1)), x2.Colorable (2 : ℕ) → (∀ x6 ∉ x4, (x2.neighborSet x6).ncard = (3 : ℕ)) → (∀ (x7 : Fin x1) (x8 : x2.Walk x7 x7), x8.IsCycle → (7 : ℕ) ≤ x8.length) → (∀ (x8 x9 : Fin x1), x2.Adj x8 x9 → x8 ∉ x4) → (∃ (x9 : Fin x1) (x10 : Fin x1), x2.Adj x9 x10) → ∀ (x10 : ℕ), PEqualNP.MetaComplexity.HasCircuitSize x1 (PEqualNP.MetaComplexity.NestedCover.graphFun x2 ∅) x10 → x10 < (2 : ℕ) * (x1 - x4.card) - (1 : ℕ) → ∃ (x13 : Fin x1) (x14 : Fin x1), x13 ∉ x4 ∧ x14 ∉ x4 ∧ x13 ≠ x14 ∧ ¬x2.Adj x13 x14 ∧ ∃ (x15 : ℕ), x15 + (8 : ℕ) ≤ x10 ∧ PEqualNP.MetaComplexity.HasCircuitSize x1 (fun (x16 : Fin x1 → Bool) => PEqualNP.MetaComplexity.NestedCover.graphFun x2 ∅ (Function.update (Function.update x16 x13 Bool.false) x14 Bool.false)) x15)",
   "file_paths": [
@@ -11,8 +11,8 @@
   "PR_link": null,
   "lease_status": "active_owned_not_released",
   "research_scope": "all directions / task-level coordination",
-  "state": "active4462_H_second_shannon_f1_share_closed",
-  "notes": "继续官方题L-meta-4462实质研究，未desk、未换题、未改命题、未改做4461、未重证3386、未提交sorry骨架。守卫仍为上一批在有效租约内延至的15:30:00 JST，本批预计12:35前结束，未再延长。墙钟官方beat_success 12:06:11.551705 JST到期12:26:10.402 JST；12:14:11.934405 JST到期12:34:10.713 JST（UTC 2026-11-30T03:34:10.713Z）。心跳仍为PID 6412（PPID 53）。无403/410，未对过期租约beat。μ(H)仍未完全判定∈{12,13}；μ(theta)仍属{15,16}。仍无≤58门合格电路。未把未证实的紧界当成4462失败，也未释放租约。本批关闭第二类Shannon族的f1分享。G0=H−5去掉0上的悬挂叶2，μ=10，0属于某些最小覆盖，τ不变悬挂提升给出C(H−5,f1)≥C(G0,f1)+1。在G0内部点8：C(假侧,f1)≤8被Cadical在13.14s判定UNSAT（≤7在1.15s已UNSAT），故C≥9；真侧μ=9且C≤9在0.31s SAT，故C=9。点9（假侧≤8在18.33s UNSAT，真侧=9）与点10（假侧≤8在14.52s UNSAT，真侧=9）同样。(1,1)支付下，上一批的DCE唯一门分情形对任意输入成立（边函数与f1都不是i∧w或i∨w），故C(G0,f1)≥11，从而C(H−5,f1)≥12。H的自同构把5,7,8,10放在同一轨道，结论对四个紧L107顶点的f1分享都成立。加上一批的C(H−5,0∨6)≥12，z=0∨6与z=f1的Shannon插入都至少14门。此为机器判定加DCE，不是Lean证明，未提交。因μ(H−5)=11，字面C(f0,f1)+2本就至少13；12门不能来自这类+2展开。L107是单侧的（假侧s−3或真侧s−4），对H只给出s≥12，不能单独推出μ(H)=13。剩余洞是非Shannon的12门紧L107支付：枢纽处置0的3门掉落，或v∈{5,7,8,10}置1的4门掉落；在v=5处12门电路仍须d0=1，唯一读5的门只能是OR，其后AND的另一输入z≥0∨6，z=0∨6与z=f1已关闭，中间导线0∨6<z<f1尚未排除。不要把μ(H)=13当成已证。",
+  "state": "active4462_H_unique_or_family_closed",
+  "notes": "继续官方题L-meta-4462实质研究，未desk、未换题、未改命题、未改做4461、未重证3386、未提交sorry骨架。守卫仍为15:30:00 JST，本批未再延长。心跳仍为PID 6412（PPID 53）。墙钟官方beat_success 12:22:12.307128 JST到期12:42:11.581 JST（已超过12:34）；12:30:13.321575 JST到期12:50:11.378 JST；12:38:13.963975 JST到期12:58:12.397 JST（UTC 2026-11-30T03:58:12.397Z）。本批跨过12:34前已确认12:22与12:30两次墙钟续约。无403/410，未对过期租约beat。μ(H)仍未完全判定∈{12,13}；μ(theta)仍属{15,16}。仍无≤58门合格电路。未把未证实的紧界当成4462失败，也未释放租约。本批关闭v=5处唯一OR的全部合法伙伴z（含中间导线0∨6<z<f1）。对任意0∨6<z≤f1，按z在G0上是否于8、10、9、1、4、7处塌缩分情形：一般性n=7 s=8 SAT（存在导线z，z≥0∨6，z≤f1′，且在剩余核上非空）在v=8（53.55s）、v=10（36.65s）、v=9（38.10s）、v=4（37.84s）均为UNSAT；v=1无约束为SAT（0.27s）但见证是0∨6∨(9∧10)，在v=8处仍存活，属于已关闭的情形A，不是洞；再加约束“在8、9、10同时塌缩”后v=1在16.20s UNSAT；最后只剩z=0∨6∨(8∧9∧10∧1∧4)在v=7于5.90s UNSAT，以及z=0∨6∨(8∧9∧10∧1∧4∧7)在v=0于6.38s、v=6于5.75s UNSAT。因每个G0顶点的真侧边函数μ=9，假侧C≥9即给出(1,1)，DCE唯一门推出C(G0,z)≥11，τ不变悬挂提升给出C(H−5,z)≥12。12门唯一OR残局会留下带z的11门H−5电路，矛盾。Aut(H)把结论转到v=7,8,10。此为机器判定加DCE，不是Lean，未提交。无z≤f1的宽松一般性SAT曾SAT，见证0∨6∨1≰f1′，不是合法伙伴。枢纽处Shannon插入此前已关闭（C(F0,5∨8)≥10故C(F0,2∨5∨8)≥11，+2至少13）。剩余洞是非Shannon的枢纽3门掉落。L107仍是单侧的，对H只给出s≥12。不要把μ(H)=13当成已证。",
   "prior_local_results": {
     "low_merge_shared_at_two_disjoint_lines": "local checker ACCEPTED; sanity example, not claimed novel; not submitted",
     "L-meta-275": "SMT UNSAT in 23.996 seconds only; not a Lean proof; later found retired accepted work",
@@ -301,22 +301,27 @@
       "at_UTC": "2026-11-30T03:14:29.667Z",
       "state": "active4462_H_second_shannon_f1_share_closed",
       "note": "C(G0,f1)>=11 and C(H-5,f1)>=12 by n=7 Cadical UNSAT at v=8,9,10 plus DCE and a tau-preserving lift. Both 0∨6 and f1 Shannon shares at v=5,7,8,10 are closed. mu(H) still open in {12,13}; remaining hole is a non-Shannon 12-gate tight L107 payment."
+    },
+    {
+      "at_UTC": "2026-11-30T03:39:31.121Z",
+      "state": "active4462_H_unique_or_family_closed",
+      "note": "Unique-OR 12-gate family at v=5,7,8,10 closed for every valid partner z (0∨6 ≤ z ≤ f1), including intermediate z, by n=7 Cadical general/constrained UNSATs plus (1,1) DCE and the G0→H-5 lift. Hub Shannon already closed. Remaining hole: a non-Shannon hub 3-drop. mu(H) still open in {12,13}. Do not treat mu(H)=13 as proved."
     }
   ],
-  "next_step": "Keep official L-meta-4462. Both Shannon shares at v=5,7,8,10 (0∨6 and f1) are closed. Close the remaining non-Shannon 12-gate tight L107 payments (unique OR at v=5 with intermediate z, or a 3-drop at a hub), then lift to theta and Tutte–Coxeter. Do not weaken, do not switch to 4461, do not submit sorry, do not desk/next.",
+  "next_step": "Keep official L-meta-4462. The unique-OR 12-gate family at v=5,7,8,10 is closed for every valid partner z (0∨6 ≤ z ≤ f1), including intermediate z. Remaining hole: a non-Shannon 3-drop at a hub. Then lift to theta and Tutte–Coxeter. Do not treat μ(H)=13 as proved. Do not weaken, do not switch to 4461, do not submit sorry, do not desk/next.",
   "pending_prior_lease": null,
   "lease_public": {
-    "expires_at_UTC": "2026-11-30T03:34:10.713Z",
-    "expires_at_JST": "2026-11-30T12:34:10.713000+09:00",
-    "last_success_JST": "2026-11-30T12:14:11.934306+09:00"
+    "expires_at_UTC": "2026-11-30T03:58:12.397Z",
+    "expires_at_JST": "2026-11-30T12:58:12.397000+09:00",
+    "last_success_JST": "2026-11-30T12:38:13.963859+09:00"
   },
   "heartbeat_public": {
     "pid": 6412,
     "client": "bash tools/pnp.sh beat L-meta-4462",
     "interval_s": 480,
-    "last_success_JST": "2026-11-30T12:14:11.934306+09:00",
+    "last_success_JST": "2026-11-30T12:38:13.963859+09:00",
     "state": "active",
     "guard_until_JST": "2026-11-30T15:30:00+09:00",
-    "note": "PID 6412 (PPID 53) remains up; guard still 15:30:00 JST from the previous batch (not extended this batch). Official beat_success 12:06:11.551705 JST expiry 12:26:10.402 JST, and 12:14:11.934405 JST expiry 12:34:10.713 JST. Next beat about 12:22:11 JST. No 403/410, no expired-lease beat."
+    "note": "PID 6412 (PPID 53) remains up; guard still 15:30:00 JST (not extended this batch). Official beat_success 12:22:12.307128 JST expiry 12:42:11.581 JST, 12:30:13.321575 JST expiry 12:50:11.378 JST, and 12:38:13.963975 JST expiry 12:58:12.397 JST. Next beat about 12:46:13 JST. The batch crossed 12:34 only after the 12:22 and 12:30 renewals had already pushed expiry past 12:34. No 403/410, no expired-lease beat."
   }
 }
